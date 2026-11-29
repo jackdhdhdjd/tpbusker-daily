@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-11-29T01:01:08.996228",
+  "updatedAt": "2026-11-29T14:00:51.808732",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -9431,26 +9431,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -10216,24 +10197,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202582595025.jpg",
               "buskerName": "徐浩偉",
               "buskerStageName": "肯特先生",
@@ -10243,13 +10206,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "漫畫、Q版、似顏繪、素描人像等現場繪製",
               "performanceContent": "Q版漫畫/似顏繪,素描,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -10352,24 +10315,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -11254,25 +11199,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr202552112440_6.png",
-              "buskerName": "邱均",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,繪畫,",
-              "performanceSubItem": "Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "似顏繪插畫",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202532814651.jpg",
               "buskerName": "吳吉安",
               "buskerStageName": null,
@@ -11282,15 +11208,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "捏麵人",
               "performanceContent": "捏麵人,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         }
       ]
     },
@@ -12908,26 +12834,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -12959,26 +12866,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -15147,24 +15035,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202541101746.jpg",
               "buskerName": "王孫瑜",
               "buskerStageName": "孫瑜",
@@ -15174,13 +15044,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "線材編織，利用不同線材搭配不同素材，變化出多樣的飾品及生活用品",
               "performanceContent": "線材編織",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -15216,24 +15086,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2026224141250.jpg",
               "buskerName": "林子鈞",
               "buskerStageName": "墨非",
@@ -15243,13 +15095,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "似顏繪速寫",
               "performanceContent": "Q版漫畫/似顏繪,素描,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -16973,11 +16825,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-08",
       "stats": {
         "totalSlots": 17,
-        "totalArtists": 23,
-        "artistsWithPhoto": 20,
+        "totalArtists": 22,
+        "artistsWithPhoto": 19,
         "starArtists": 0,
         "ximenArtists": 14,
-        "xinyiArtists": 9
+        "xinyiArtists": 8
       },
       "schedule": [
         {
@@ -17145,45 +16997,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "placeRid": 104,
               "district": "信義區",
               "isStar": false
-            },
-            {
-              "headShot": "bkr20260810230000.jpg",
-              "buskerName": "林世豐",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "小提琴演奏",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 1,
-              "viewname": 1,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr20260618141523_6.jpg",
-              "buskerName": "林宥丞",
-              "buskerStageName": "Yoson",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,弦樂器類,",
-              "performanceSubItem": "歌唱,吉他,",
-              "project": "",
-              "projectdesc": "吉他彈唱，一邊彈吉他、一邊唱歌，並將吉他聲與人聲一同由音響播放出來，當然有時候不用音響也是可以的。",
-              "performanceContent": "歌唱,吉他,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -18154,11 +17970,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-09",
       "stats": {
         "totalSlots": 16,
-        "totalArtists": 23,
-        "artistsWithPhoto": 20,
+        "totalArtists": 21,
+        "artistsWithPhoto": 18,
         "starArtists": 0,
         "ximenArtists": 14,
-        "xinyiArtists": 9
+        "xinyiArtists": 7
       },
       "schedule": [
         {
@@ -18323,40 +18139,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "performanceContent": "行動雕像,詩歌朗誦/說故事,",
               "bulletinRank": 1,
               "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            },
-            {
-              "headShot": "bkr20260618141523_6.jpg",
-              "buskerName": "林宥丞",
-              "buskerStageName": "Yoson",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,弦樂器類,",
-              "performanceSubItem": "歌唱,吉他,",
-              "project": "",
-              "projectdesc": "吉他彈唱，一邊彈吉他、一邊唱歌，並將吉他聲與人聲一同由音響播放出來，當然有時候不用音響也是可以的。",
-              "performanceContent": "歌唱,吉他,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            },
-            {
-              "headShot": "bkr20260810230000.jpg",
-              "buskerName": "林世豐",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "小提琴演奏",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 1,
-              "viewname": 1,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
@@ -19266,11 +19048,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-10",
       "stats": {
         "totalSlots": 18,
-        "totalArtists": 25,
-        "artistsWithPhoto": 24,
+        "totalArtists": 24,
+        "artistsWithPhoto": 23,
         "starArtists": 0,
         "ximenArtists": 15,
-        "xinyiArtists": 10
+        "xinyiArtists": 9
       },
       "schedule": [
         {
@@ -19423,23 +19205,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeStart": "18:00",
           "timeEnd": "22:00",
           "artists": [
-            {
-              "headShot": "bkr20260810230000.jpg",
-              "buskerName": "林世豐",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "小提琴演奏",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 1,
-              "viewname": 1,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            },
             {
               "headShot": "bkr20263212217_6.jpeg",
               "buskerName": "廖莉筑",
@@ -20242,24 +20007,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "李玉堂",
-              "buskerStageName": "堂圖魚",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,",
-              "performanceSubItem": "",
-              "project": "人像畫",
-              "projectdesc": "",
-              "performanceContent": "人像畫",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
