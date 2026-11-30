@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-11-30T01:46:52.383287",
+  "updatedAt": "2026-11-30T16:42:22.077582",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -6841,26 +6841,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr20261002103001.jpg",
-              "buskerName": "劉毅鎧",
-              "buskerStageName": "整天在耍智障，想當勇者欣梅爾，魔法少女小公主",
-              "performancetype": "Performing Arts",
-              "performanceItem": "舞蹈類,其他-表演藝術類,戲劇類,",
-              "performanceSubItem": "舞蹈,行動雕像,默劇,",
-              "project": null,
-              "projectdesc": "默劇、角色扮演：迷因、動漫人物動作以及莉卡娃娃\r\n舞蹈：宅舞（動漫舞蹈）、迷因以及文藝復興 空氣樂器",
-              "performanceContent": "舞蹈,行動雕像,默劇,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -7406,26 +7387,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "張安和",
-              "buskerStageName": "有路安",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "氣球互動表演、造型氣球",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         }
       ]
     },
@@ -10182,25 +10144,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr202562314148.jpg",
-              "buskerName": "江曉群",
-              "buskerStageName": "阿普蕾一號",
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,繪畫,創意手作,",
-              "performanceSubItem": "歌唱,相聲,說唱,詩歌朗誦/說故事,脫口秀,Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "project": "羊毛氈手作品",
-              "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
-              "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202562314420.jpg",
               "buskerName": "劉昕杰",
               "buskerStageName": "阿普蕾一號",
@@ -10210,15 +10153,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -10233,25 +10176,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr202562314420.jpg",
-              "buskerName": "劉昕杰",
-              "buskerStageName": "阿普蕾一號",
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,繪畫,創意手作,",
-              "performanceSubItem": "歌唱,說唱,脫口秀,詩歌朗誦/說故事,相聲,素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "project": "羊毛氈手作品",
-              "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
-              "performanceContent": "素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202562314148.jpg",
               "buskerName": "江曉群",
               "buskerStageName": "阿普蕾一號",
@@ -10261,15 +10185,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         }
       ]
     },
@@ -10277,10 +10201,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-06",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 46,
-        "artistsWithPhoto": 42,
+        "totalArtists": 45,
+        "artistsWithPhoto": 41,
         "starArtists": 0,
-        "ximenArtists": 34,
+        "ximenArtists": 33,
         "xinyiArtists": 12
       },
       "schedule": [
@@ -11039,23 +10963,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr20261002103001.jpg",
-              "buskerName": "劉毅鎧",
-              "buskerStageName": "整天在耍智障，想當勇者欣梅爾，魔法少女小公主",
-              "performancetype": "Performing Arts",
-              "performanceItem": "舞蹈類,其他-表演藝術類,戲劇類,",
-              "performanceSubItem": "舞蹈,行動雕像,默劇,",
-              "project": null,
-              "projectdesc": "默劇、角色扮演：迷因、動漫人物動作以及莉卡娃娃\r\n舞蹈：宅舞（動漫舞蹈）、迷因以及文藝復興 空氣樂器",
-              "performanceContent": "舞蹈,行動雕像,默劇,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            },
-            {
               "headShot": "bkr20260727020002.jpg",
               "buskerName": "陳弘祐",
               "buskerStageName": "🥸",
@@ -11171,15 +11078,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20260704003840_6.jpg",
-              "buskerName": "韓秉軒",
-              "buskerStageName": null,
+              "headShot": "bkr202585171823.jpg",
+              "buskerName": "何昕鴻",
+              "buskerStageName": "豆漿",
               "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,",
-              "performanceSubItem": "歌唱,",
+              "performanceItem": "弦樂器類,",
+              "performanceSubItem": "小提琴,",
               "project": "",
-              "projectdesc": "駐唱",
-              "performanceContent": "歌唱,",
+              "projectdesc": "小提琴演奏",
+              "performanceContent": "小提琴,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -11190,24 +11097,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr202585171823.jpg",
-              "buskerName": "何昕鴻",
-              "buskerStageName": "豆漿",
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": "",
-              "projectdesc": "小提琴演奏",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": null,
               "buskerName": "張育銘",
               "buskerStageName": "老派",
@@ -11217,14 +11106,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他彈唱",
               "performanceContent": "吉他,歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr202563135841.jpg",
@@ -11236,14 +11125,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他、電子琴、歌唱",
               "performanceContent": "吉他,歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr20260909193000.jpg",
@@ -11255,14 +11144,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "歌唱(伴奏帶)、吉他、說唱",
               "performanceContent": "吉他,歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr202582523432_6.jpeg",
@@ -11274,14 +11163,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他、電子琴、歌唱(伴奏帶)",
               "performanceContent": "吉他,歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -12425,25 +12314,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr202562314148.jpg",
-              "buskerName": "江曉群",
-              "buskerStageName": "阿普蕾一號",
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,繪畫,創意手作,",
-              "performanceSubItem": "歌唱,相聲,說唱,詩歌朗誦/說故事,脫口秀,Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "project": "羊毛氈手作品",
-              "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
-              "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202562314420.jpg",
               "buskerName": "劉昕杰",
               "buskerStageName": "阿普蕾一號",
@@ -12453,15 +12323,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -12476,25 +12346,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr202562314420.jpg",
-              "buskerName": "劉昕杰",
-              "buskerStageName": "阿普蕾一號",
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,繪畫,創意手作,",
-              "performanceSubItem": "歌唱,說唱,脫口秀,詩歌朗誦/說故事,相聲,素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "project": "羊毛氈手作品",
-              "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
-              "performanceContent": "素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202562314148.jpg",
               "buskerName": "江曉群",
               "buskerStageName": "阿普蕾一號",
@@ -12504,15 +12355,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         }
       ]
     },
@@ -13135,26 +12986,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr20261002103001.jpg",
-              "buskerName": "劉毅鎧",
-              "buskerStageName": "整天在耍智障，想當勇者欣梅爾，魔法少女小公主",
-              "performancetype": "Performing Arts",
-              "performanceItem": "舞蹈類,其他-表演藝術類,戲劇類,",
-              "performanceSubItem": "舞蹈,行動雕像,默劇,",
-              "project": null,
-              "projectdesc": "默劇、角色扮演：迷因、動漫人物動作以及莉卡娃娃\r\n舞蹈：宅舞（動漫舞蹈）、迷因以及文藝復興 空氣樂器",
-              "performanceContent": "舞蹈,行動雕像,默劇,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -14245,25 +14077,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             },
             {
-              "headShot": "bkr20261002103001.jpg",
-              "buskerName": "劉毅鎧",
-              "buskerStageName": "整天在耍智障，想當勇者欣梅爾，魔法少女小公主",
-              "performancetype": "Performing Arts",
-              "performanceItem": "舞蹈類,其他-表演藝術類,戲劇類,",
-              "performanceSubItem": "舞蹈,行動雕像,默劇,",
-              "project": null,
-              "projectdesc": "默劇、角色扮演：迷因、動漫人物動作以及莉卡娃娃\r\n舞蹈：宅舞（動漫舞蹈）、迷因以及文藝復興 空氣樂器",
-              "performanceContent": "舞蹈,行動雕像,默劇,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202522495831.jpg",
               "buskerName": "蔡宗佑",
               "buskerStageName": null,
@@ -14273,15 +14086,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "花式扯鈴",
               "performanceContent": "花式扯鈴,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -23745,24 +23558,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "張安和",
-              "buskerStageName": "有路安",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "氣球互動表演、造型氣球",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202552112440_6.png",
               "buskerName": "邱均",
               "buskerStageName": null,
@@ -23772,13 +23567,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "似顏繪插畫",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         }
@@ -23789,7 +23584,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 9,
         "totalArtists": 12,
-        "artistsWithPhoto": 10,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
         "ximenArtists": 10,
         "xinyiArtists": 2
@@ -24416,25 +24211,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "張安和",
-              "buskerStageName": "有路安",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "氣球互動表演、造型氣球",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202552112440_6.png",
               "buskerName": "邱均",
               "buskerStageName": null,
@@ -24444,15 +24220,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "似顏繪插畫",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         }
       ]
     }
