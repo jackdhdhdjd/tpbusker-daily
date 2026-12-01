@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-01T09:13:45.119338",
+  "updatedAt": "2026-12-01T23:36:28.261972",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -6598,25 +6598,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr202553163543_6.jpg",
-              "buskerName": "何昆益",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "其他-視覺藝術類,其他-工藝藝術類,",
-              "performanceSubItem": "",
-              "project": "清水模混凝土工藝、彩繪",
-              "projectdesc": "清水模混凝土工藝、彩繪",
-              "performanceContent": "清水模混凝土工藝、彩繪",
-              "bulletinRank": 1,
-              "viewname": 1,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202511711654.jpg",
               "buskerName": "黃孟偉",
               "buskerStageName": null,
@@ -6626,15 +6607,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "造型氣球/氣球秀",
               "performanceContent": "造型氣球,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -8568,25 +8549,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr202511711654.jpg",
-              "buskerName": "黃孟偉",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "造型氣球/氣球秀",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202553163543_6.jpg",
               "buskerName": "何昆益",
               "buskerStageName": null,
@@ -8596,15 +8558,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "清水模混凝土工藝、彩繪",
               "projectdesc": "清水模混凝土工藝、彩繪",
               "performanceContent": "清水模混凝土工藝、彩繪",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -12636,25 +12598,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20261113204426_6.png",
-              "buskerName": "徐珊茹",
-              "buskerStageName": "Sarah",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,",
-              "performanceSubItem": "歌唱,DJ,",
-              "project": "",
-              "projectdesc": "DJ",
-              "performanceContent": "歌唱,DJ,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr202622315846.jpg",
               "buskerName": "施景珆",
               "buskerStageName": null,
@@ -12664,14 +12607,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他、歌唱",
               "performanceContent": "歌唱,吉他,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr20260618183932_6.jpeg",
               "buskerName": "李世堅",
@@ -12682,13 +12626,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "演唱流行歌曲、福音詩歌、個人創作",
               "performanceContent": "歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -18294,24 +18238,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20258144151_6.jpeg",
-              "buskerName": "李宇翔",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "特技類,",
-              "performanceSubItem": "花式扯鈴,",
-              "project": "",
-              "projectdesc": "扯鈴",
-              "performanceContent": "花式扯鈴,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20261121143000.jpg",
               "buskerName": "鄭康平",
               "buskerStageName": null,
@@ -18321,13 +18247,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "扯鈴",
               "performanceContent": "花式扯鈴,馬戲,雜耍,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
