@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-03T04:45:30.681803",
+  "updatedAt": "2026-12-03T20:24:47.759900",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -9005,11 +9005,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-08",
       "stats": {
         "totalSlots": 17,
-        "totalArtists": 21,
-        "artistsWithPhoto": 18,
+        "totalArtists": 22,
+        "artistsWithPhoto": 19,
         "starArtists": 0,
         "ximenArtists": 14,
-        "xinyiArtists": 7
+        "xinyiArtists": 8
       },
       "schedule": [
         {
@@ -9023,8 +9023,45 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
-          "waitlist": []
+          "artists": [
+            {
+              "headShot": "bkr20260915195121_6.jpg",
+              "buskerName": "林萩璇",
+              "buskerStageName": "Lily",
+              "performancetype": "Performing Arts",
+              "performanceItem": "歌唱或口技類,",
+              "performanceSubItem": "歌唱,",
+              "project": "",
+              "projectdesc": "有另外一位吉他手現場伴奏，我負責唱歌。",
+              "performanceContent": "歌唱,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr202531014855.jpg",
+              "buskerName": "蔡清華",
+              "buskerStageName": "衣霸子",
+              "performancetype": "Performing Arts",
+              "performanceItem": "歌唱或口技類,",
+              "performanceSubItem": "歌唱,",
+              "project": "",
+              "projectdesc": "歌唱",
+              "performanceContent": "歌唱,",
+              "bulletinRank": 2,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false,
+              "waitlistRank": "備1"
+            }
+          ]
         },
         {
           "placeRid": 104,
