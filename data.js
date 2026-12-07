@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-07T01:41:56.519998",
+  "updatedAt": "2026-12-07T16:46:04.871781",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -9282,12 +9282,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-12": {
       "date": "2026-12-12",
       "stats": {
-        "totalSlots": 31,
-        "totalArtists": 37,
+        "totalSlots": 29,
+        "totalArtists": 35,
         "artistsWithPhoto": 31,
         "starArtists": 1,
         "ximenArtists": 0,
-        "xinyiArtists": 37
+        "xinyiArtists": 35
       },
       "schedule": [
         {
@@ -10095,70 +10095,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 104,
           "district": "信義區",
           "isStar": false,
-          "venueRid": 326,
-          "venueName": "N點-表演藝術類(非音樂類、不得使用擴音設備)",
-          "venueSubname": "新光三越A8中段(燈柱編號089對面)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "謝仲瑜",
-              "buskerStageName": "大帥",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "行動雕像,造型氣球,",
-              "project": "",
-              "projectdesc": "表演藝術：行動雕像\r\n工藝藝術：造型氣球",
-              "performanceContent": "行動雕像,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 326,
-          "venueName": "N點-表演藝術類(非音樂類、不得使用擴音設備)",
-          "venueSubname": "新光三越A8中段(燈柱編號089對面)",
-          "timeRid": 171,
-          "timeName": "下午1330-1730",
-          "timeStart": "13:30",
-          "timeEnd": "17:30",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "謝仲瑜",
-              "buskerStageName": "大帥",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "行動雕像,造型氣球,",
-              "project": "",
-              "projectdesc": "表演藝術：行動雕像\r\n工藝藝術：造型氣球",
-              "performanceContent": "行動雕像,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
           "venueRid": 300,
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
@@ -10958,12 +10894,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-13": {
       "date": "2026-12-13",
       "stats": {
-        "totalSlots": 53,
-        "totalArtists": 64,
-        "artistsWithPhoto": 54,
+        "totalSlots": 51,
+        "totalArtists": 61,
+        "artistsWithPhoto": 53,
         "starArtists": 0,
-        "ximenArtists": 30,
-        "xinyiArtists": 34
+        "ximenArtists": 29,
+        "xinyiArtists": 32
       },
       "schedule": [
         {
@@ -11966,70 +11902,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 104,
           "district": "信義區",
           "isStar": false,
-          "venueRid": 326,
-          "venueName": "N點-表演藝術類(非音樂類、不得使用擴音設備)",
-          "venueSubname": "新光三越A8中段(燈柱編號089對面)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "謝仲瑜",
-              "buskerStageName": "大帥",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "行動雕像,造型氣球,",
-              "project": "",
-              "projectdesc": "表演藝術：行動雕像\r\n工藝藝術：造型氣球",
-              "performanceContent": "行動雕像,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 326,
-          "venueName": "N點-表演藝術類(非音樂類、不得使用擴音設備)",
-          "venueSubname": "新光三越A8中段(燈柱編號089對面)",
-          "timeRid": 171,
-          "timeName": "下午1330-1730",
-          "timeStart": "13:30",
-          "timeEnd": "17:30",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "謝仲瑜",
-              "buskerStageName": "大帥",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "行動雕像,造型氣球,",
-              "project": "",
-              "projectdesc": "表演藝術：行動雕像\r\n工藝藝術：造型氣球",
-              "performanceContent": "行動雕像,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
           "venueRid": 300,
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
@@ -12910,23 +12782,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "performanceContent": "花式扯鈴,花式呼拉圈,",
               "bulletinRank": 1,
               "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            },
-            {
-              "headShot": "bkr20260709140001.jpg",
-              "buskerName": "洪韻棻",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "特技類,",
-              "performanceSubItem": "花式呼拉圈,轉毯,",
-              "project": "",
-              "projectdesc": "呼拉圈、轉毯",
-              "performanceContent": "花式呼拉圈,轉毯,",
-              "bulletinRank": 1,
-              "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
