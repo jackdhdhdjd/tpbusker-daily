@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-08T06:38:34.743730",
+  "updatedAt": "2026-12-08T16:24:34.867700",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -5989,7 +5989,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 18,
         "totalArtists": 25,
-        "artistsWithPhoto": 22,
+        "artistsWithPhoto": 23,
         "starArtists": 0,
         "ximenArtists": 14,
         "xinyiArtists": 11
@@ -6301,43 +6301,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20261122180000.jpg",
-              "buskerName": "張𥣞籈",
-              "buskerStageName": "Yangjinma張語卿",
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "電小提琴/聲學小提琴演奏(含伴奏帶)",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr2026423174751.jpg",
-              "buskerName": "蔡孟蓉",
-              "buskerStageName": "孟孟",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,",
-              "performanceSubItem": "歌唱,",
-              "project": "",
-              "projectdesc": "歌唱(伴奏帶)",
-              "performanceContent": "歌唱,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20251121175318.jpg",
               "buskerName": "羅仕茹",
               "buskerStageName": "羅小白",
@@ -6347,15 +6310,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "爵士鼓",
               "performanceContent": "爵士鼓,",
-              "bulletinRank": 3,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備2"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -6402,25 +6365,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "林鐵成",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,編織,造型吸管,",
-              "project": "",
-              "projectdesc": "研習...傳承阿公阿嬤時代的\"台灣本土文化\"~草、竹編織手藝，再從新研發~運用多媒材(吸管、塑膠管、緞帶、打包帶...等，手作造型)，可吸、吹、玩、樂、賞...!增添生活樂趣!",
-              "performanceContent": "複合媒材飾品工藝,編織,造型吸管,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025225105215.jpg",
               "buskerName": "仇春英",
               "buskerStageName": null,
@@ -6430,15 +6374,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "運用吸管做出動物、植物造型",
               "performanceContent": "造型吸管,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -7692,24 +7636,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20261122180000.jpg",
-              "buskerName": "張𥣞籈",
-              "buskerStageName": "Yangjinma張語卿",
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "電小提琴/聲學小提琴演奏(含伴奏帶)",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20260528230408_6.jpg",
               "buskerName": "陳翔",
               "buskerStageName": "丞相",
@@ -7719,13 +7645,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "本人以「現場演唱」為主要展演形式，擁有豐富的街頭演出、餐廳／咖啡廳駐唱、商演活動及企業尾牙表演經驗。曲風涵蓋華語流行、抒情、輕快互動歌曲等，並能根據不同場地氛圍與觀眾年齡層調整歌單與演出節奏。雖然我為男聲演唱者，但我擅長詮釋女聲歌曲，並透過技巧與情感表現，帶出女性歌曲的細膩與張力，為演出增添更多層次感，並因此獲得「小周深」的稱號。\n\n我的表演特色為雙聲道演唱，能夠同時呈現男女聲的音域特性，創造豐富的音樂層次，讓每一首歌都能有別於傳統單一聲線的詮釋。我深受歌手如張韶涵、周深、單依純與王心凌等的影響，偏好演繹他們作品中所展現的情感深度與音樂美感，並努力將這些元素融入我的表演中。\n\n演出可依需求搭配伴奏或簡易音響設備，靈活進行 30–120 分鐘的彈性演出，並營造溫暖、近距離的現場氛圍，與觀眾產生深度的情感共鳴。我的演唱不僅是一場音樂表演，更是一種情感的交流與沉浸式的音樂體驗。",
               "performanceContent": "歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -7742,25 +7668,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20261122180000.jpg",
-              "buskerName": "張𥣞籈",
-              "buskerStageName": "Yangjinma張語卿",
-              "performancetype": "Performing Arts",
-              "performanceItem": "弦樂器類,",
-              "performanceSubItem": "小提琴,",
-              "project": null,
-              "projectdesc": "電小提琴/聲學小提琴演奏(含伴奏帶)",
-              "performanceContent": "小提琴,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025418111923.jpg",
               "buskerName": "簡嘉佑",
               "buskerStageName": "JIA",
@@ -7770,6 +7677,25 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他、歌唱",
               "performanceContent": "歌唱,吉他,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr20261208190000.jpg",
+              "buskerName": "李采軒",
+              "buskerStageName": "hsuanlee",
+              "performancetype": "Performing Arts",
+              "performanceItem": "歌唱或口技類,弦樂器類,",
+              "performanceSubItem": "說唱,吉他,",
+              "project": null,
+              "projectdesc": "吉他彈唱",
+              "performanceContent": "說唱,吉他,",
               "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
@@ -7777,24 +7703,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "信義區",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": "bkr20241231102950.jpg",
-              "buskerName": "李采軒",
-              "buskerStageName": "hsuanlee",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,弦樂器類,",
-              "performanceSubItem": "說唱,吉他,",
-              "project": "",
-              "projectdesc": "吉他彈唱",
-              "performanceContent": "說唱,吉他,",
-              "bulletinRank": 3,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -8898,9 +8806,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "buskerName": "盧漢",
               "buskerStageName": "盧拔",
               "performancetype": "Performing Arts",
-              "performanceItem": "其他-表演藝術類,",
-              "performanceSubItem": "",
-              "project": "演唱",
+              "performanceItem": "歌唱或口技類,",
+              "performanceSubItem": "歌唱,",
+              "project": "",
               "projectdesc": "伴唱類：音樂伴唱",
               "performanceContent": "歌唱,",
               "bulletinRank": 3,
@@ -9380,13 +9288,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20241231102950.jpg",
+              "headShot": "bkr20261208190000.jpg",
               "buskerName": "李采軒",
               "buskerStageName": "hsuanlee",
               "performancetype": "Performing Arts",
               "performanceItem": "歌唱或口技類,弦樂器類,",
               "performanceSubItem": "說唱,吉他,",
-              "project": "",
+              "project": null,
               "projectdesc": "吉他彈唱",
               "performanceContent": "說唱,吉他,",
               "bulletinRank": 2,
@@ -9519,15 +9427,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2026423174751.jpg",
-              "buskerName": "蔡孟蓉",
-              "buskerStageName": "孟孟",
+              "headShot": "bkr20260702141540.jpg",
+              "buskerName": "黃健安",
+              "buskerStageName": "安安",
               "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,",
-              "performanceSubItem": "歌唱,",
-              "project": "",
-              "projectdesc": "歌唱(伴奏帶)",
-              "performanceContent": "歌唱,",
+              "performanceItem": "打擊樂器類(爵士鼓),打擊樂器類(其他鼓類),",
+              "performanceSubItem": "爵士鼓,鼓,",
+              "project": null,
+              "projectdesc": "爵士鼓演奏",
+              "performanceContent": "爵士鼓,鼓,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -9538,24 +9446,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20260702141540.jpg",
-              "buskerName": "黃健安",
-              "buskerStageName": "安安",
-              "performancetype": "Performing Arts",
-              "performanceItem": "打擊樂器類(爵士鼓),打擊樂器類(其他鼓類),",
-              "performanceSubItem": "爵士鼓,鼓,",
-              "project": null,
-              "projectdesc": "爵士鼓演奏",
-              "performanceContent": "爵士鼓,鼓,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20261019144412_6.jpg",
               "buskerName": "李思穎",
               "buskerStageName": "思思",
@@ -9565,13 +9455,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "一場表演下來，除唱歌且能主和聲自由切換外，還能轉換為拉二胡，亦能走動式表演使觀眾近距離欣賞，能唱能演奏，表演豐富化。",
               "performanceContent": "歌唱,胡琴,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
