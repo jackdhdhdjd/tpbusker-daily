@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-10T08:42:54.231476",
+  "updatedAt": "2026-12-10T20:41:40.564898",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -6355,12 +6355,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-13": {
       "date": "2026-12-13",
       "stats": {
-        "totalSlots": 51,
-        "totalArtists": 61,
-        "artistsWithPhoto": 53,
+        "totalSlots": 50,
+        "totalArtists": 60,
+        "artistsWithPhoto": 52,
         "starArtists": 0,
         "ximenArtists": 29,
-        "xinyiArtists": 32
+        "xinyiArtists": 31
       },
       "schedule": [
         {
@@ -7597,25 +7597,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025218103625.jpg",
-              "buskerName": "陳秀𢘭",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "展演傳統的捏塑技法,現場捏塑各式公仔、客制人物、寵物公仔",
-              "performanceContent": "捏麵人,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025227161245.jpg",
               "buskerName": "陳金佑",
               "buskerStageName": null,
@@ -7625,38 +7606,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "傳統口吹式吹糖；新式吹管吹糖",
               "performanceContent": "吹糖,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 322,
-          "venueName": "22號點",
-          "venueSubname": "新光三越A9中段(面向星巴克右側)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr2025218103625.jpg",
-              "buskerName": "陳秀𢘭",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "展演傳統的捏塑技法,現場捏塑各式公仔、客制人物、寵物公仔",
-              "performanceContent": "捏麵人,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -9572,25 +9521,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr202562314420.jpg",
-              "buskerName": "劉昕杰",
-              "buskerStageName": "阿普蕾一號",
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "歌唱或口技類,其他-表演藝術類,繪畫,創意手作,",
-              "performanceSubItem": "歌唱,說唱,脫口秀,詩歌朗誦/說故事,相聲,素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "project": "羊毛氈手作品",
-              "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
-              "performanceContent": "素描,彩繪,Q版漫畫/似顏繪,複合媒材飾品工藝,燒烙畫,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025612134310.jpg",
               "buskerName": "張陸治",
               "buskerStageName": "Lc",
@@ -9600,14 +9530,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "Caricature誇飾畫",
               "projectdesc": "Caricature 誇飾畫、肖像繪圖",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202562314148.jpg",
               "buskerName": "江曉群",
@@ -9618,13 +9549,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -12646,11 +12577,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-19",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 39,
-        "artistsWithPhoto": 35,
+        "totalArtists": 40,
+        "artistsWithPhoto": 34,
         "starArtists": 3,
         "ximenArtists": 27,
-        "xinyiArtists": 12
+        "xinyiArtists": 13
       },
       "schedule": [
         {
@@ -12843,25 +12774,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2026415204334_6.jpg",
-              "buskerName": "陳威宇",
-              "buskerStageName": "雨和",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,弦樂器類,",
-              "performanceSubItem": "歌唱,吉他,",
-              "project": "",
-              "projectdesc": "歌唱,吉他彈唱",
-              "performanceContent": "歌唱,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": null,
               "buskerName": "徐慶昌",
               "buskerStageName": "阿昌仔",
@@ -12871,14 +12783,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "歌唱(音樂伴奏)\n喜歡歌唱跟民眾同樂",
               "performanceContent": "歌唱,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             },
             {
               "headShot": null,
@@ -12890,15 +12801,16 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "歌唱伴唱 \n",
               "performanceContent": "歌唱,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202555115225.jpg",
               "buskerName": "楊榮偉",
@@ -12909,13 +12821,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "歌唱",
               "projectdesc": "歌唱",
               "performanceContent": "唱歌",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
