@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-13T08:22:06.927343",
+  "updatedAt": "2026-12-13T19:47:32.625390",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -7638,25 +7638,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20261209133000.jpg",
-              "buskerName": "張佳琪",
-              "buskerStageName": "Nasume娜蘇米",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
-              "project": null,
-              "projectdesc": "金屬雕塑結合花藝作品\r\n現場鋁線折字(中文、英文、日文、韓文)，鋁線造形鑰匙圈、客製化服務指定樣式、飾品設計(項鍊、手鋉、耳環等)、文具用品創作(迴紋針、名片架、文件夾等)。金屬造形結合花藝作品。",
-              "performanceContent": "複合媒材飾品工藝,鋁線創作,金屬工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2026112165817.jpg",
               "buskerName": "甯其正",
               "buskerStageName": "甯正在畫畫 NOW",
@@ -7666,14 +7647,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "街頭速畫美學，現場客製肖像漫畫、木雕電烙畫，黏土公仔捏塑、立體工藝。",
               "performanceContent": "素描,燒烙畫,黏土創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
@@ -7684,13 +7666,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -7936,23 +7918,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20251014105820.jpg",
-              "buskerName": "夏鈴",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "特技類,",
-              "performanceSubItem": "倒立,轉毯,",
-              "project": "",
-              "projectdesc": "特技、倒立、轉毯",
-              "performanceContent": "倒立,轉毯,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            },
-            {
               "headShot": "bkr2025825101635.jpg",
               "buskerName": "李承泰",
               "buskerStageName": "🌚🌚",
@@ -7985,9 +7950,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "placeRid": 1,
               "district": "西門町",
               "isStar": false
-            }
-          ],
-          "waitlist": [
+            },
             {
               "headShot": "bkr202577175454.jpg",
               "buskerName": "艾安德",
@@ -7998,14 +7961,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "平衡晃管",
               "projectdesc": "特技(平衡晃管)",
               "performanceContent": "特技(平衡晃管)",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2025313102411.jpg",
               "buskerName": "伍冠熹",
@@ -8016,13 +7980,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "馬戲-水流星雜技表演",
               "performanceContent": "馬戲,流星球,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -11528,7 +11492,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 36,
         "totalArtists": 40,
-        "artistsWithPhoto": 35,
+        "artistsWithPhoto": 36,
         "starArtists": 0,
         "ximenArtists": 28,
         "xinyiArtists": 12
@@ -12910,15 +12874,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "涂安憶",
-              "buskerStageName": "Ann",
+              "headShot": "bkr2024123110223.jpg",
+              "buskerName": "葉芳誌",
+              "buskerStageName": "US手工坊",
               "performancetype": "Craft Arts",
               "performanceItem": "創意手作,",
-              "performanceSubItem": "鋁線創作,",
+              "performanceSubItem": "金屬工藝,鋁線創作,",
               "project": "",
-              "projectdesc": "彩色鋁線現場製作圖案",
-              "performanceContent": "鋁線創作,",
+              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
+              "performanceContent": "金屬工藝,鋁線創作,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -12929,24 +12893,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2024123110223.jpg",
-              "buskerName": "葉芳誌",
-              "buskerStageName": "US手工坊",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,鋁線創作,",
-              "project": "",
-              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
-              "performanceContent": "金屬工藝,鋁線創作,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202571313312_6.jpg",
               "buskerName": "謝宏昀",
               "buskerStageName": null,
@@ -12956,13 +12902,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "鋁線工藝",
               "projectdesc": "鋁線工藝",
               "performanceContent": "鋁線工藝",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -19447,7 +19393,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 37,
         "totalArtists": 40,
-        "artistsWithPhoto": 36,
+        "artistsWithPhoto": 37,
         "starArtists": 3,
         "ximenArtists": 27,
         "xinyiArtists": 13
@@ -20885,15 +20831,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "涂安憶",
-              "buskerStageName": "Ann",
+              "headShot": "bkr2024123110223.jpg",
+              "buskerName": "葉芳誌",
+              "buskerStageName": "US手工坊",
               "performancetype": "Craft Arts",
               "performanceItem": "創意手作,",
-              "performanceSubItem": "鋁線創作,",
+              "performanceSubItem": "金屬工藝,鋁線創作,",
               "project": "",
-              "projectdesc": "彩色鋁線現場製作圖案",
-              "performanceContent": "鋁線創作,",
+              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
+              "performanceContent": "金屬工藝,鋁線創作,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -20904,24 +20850,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2024123110223.jpg",
-              "buskerName": "葉芳誌",
-              "buskerStageName": "US手工坊",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,鋁線創作,",
-              "project": "",
-              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
-              "performanceContent": "金屬工藝,鋁線創作,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202571313312_6.jpg",
               "buskerName": "謝宏昀",
               "buskerStageName": null,
@@ -20931,13 +20859,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "鋁線工藝",
               "projectdesc": "鋁線工藝",
               "performanceContent": "鋁線工藝",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
