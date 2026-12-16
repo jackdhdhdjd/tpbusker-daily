@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-16T00:58:20.348290",
+  "updatedAt": "2026-12-16T09:05:35.244391",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -1493,6 +1493,34 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "placetimeEtime": "22:00",
       "placetimeDesc": null,
       "placetimeSort": 2,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 196,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "下午1330-1730街藝之星限定",
+      "placetimeStime": "13:30",
+      "placetimeEtime": "17:30",
+      "placetimeDesc": null,
+      "placetimeSort": 99,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 197,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "下午1800-2200街藝之星限定",
+      "placetimeStime": "18:00",
+      "placetimeEtime": "22:00",
+      "placetimeDesc": null,
+      "placetimeSort": 99,
       "placetimeH": 1,
       "placetimeBustar": 0
     },
@@ -4290,11 +4318,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-19",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 40,
+        "totalArtists": 42,
         "artistsWithPhoto": 34,
         "starArtists": 3,
         "ximenArtists": 27,
-        "xinyiArtists": 13
+        "xinyiArtists": 15
       },
       "schedule": [
         {
@@ -4695,25 +4723,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2025218103625.jpg",
-              "buskerName": "陳秀𢘭",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "展演傳統的捏塑技法,現場捏塑各式公仔、客制人物、寵物公仔",
-              "performanceContent": "捏麵人,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": null,
               "buskerName": "杉山大明",
               "buskerStageName": "大明◎Hiroaki_EN",
@@ -4723,14 +4732,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "依據對客人的印象及感覺，畫出給客人的獨一無二畫作。",
               "performanceContent": "水彩,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             },
             {
               "headShot": "bkr2026211113811_6.jpg",
@@ -4742,15 +4750,16 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "似源繪、抽象畫",
               "projectdesc": "似源繪：一對一的方式與客人對話，現場為每位客人畫出屬於自己的獨一無二的抽象畫。",
               "performanceContent": "水彩,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": null,
               "buskerName": "陳苡瑄",
@@ -4761,13 +4770,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "複合媒材/客制飾品製作、鉤針編織，1.使用複合式媒材(例如UV膠、金屬、凝膠等)做出飾品。 2.鉤針編織",
               "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -4784,25 +4793,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025218103625.jpg",
-              "buskerName": "陳秀𢘭",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "展演傳統的捏塑技法,現場捏塑各式公仔、客制人物、寵物公仔",
-              "performanceContent": "捏麵人,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": null,
               "buskerName": "杉山大明",
               "buskerStageName": "大明◎Hiroaki_EN",
@@ -4812,14 +4802,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "依據對客人的印象及感覺，畫出給客人的獨一無二畫作。",
               "performanceContent": "水彩,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             },
             {
               "headShot": "bkr2026211113811_6.jpg",
@@ -4831,15 +4820,16 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "似源繪、抽象畫",
               "projectdesc": "似源繪：一對一的方式與客人對話，現場為每位客人畫出屬於自己的獨一無二的抽象畫。",
               "performanceContent": "水彩,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2025102152613.jpg",
               "buskerName": "梁建鎮",
@@ -4850,13 +4840,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "捏麵人",
               "performanceContent": "捏麵人,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -6453,7 +6443,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 36,
         "totalArtists": 40,
-        "artistsWithPhoto": 36,
+        "artistsWithPhoto": 35,
         "starArtists": 0,
         "ximenArtists": 28,
         "xinyiArtists": 12
@@ -6768,15 +6758,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2025218103625.jpg",
-              "buskerName": "陳秀𢘭",
-              "buskerStageName": null,
+              "headShot": null,
+              "buskerName": "陳苡瑄",
+              "buskerStageName": "陳苡瑄",
               "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
+              "performanceItem": "創意手作,",
+              "performanceSubItem": "複合媒材飾品工藝,",
               "project": "",
-              "projectdesc": "展演傳統的捏塑技法,現場捏塑各式公仔、客制人物、寵物公仔",
-              "performanceContent": "捏麵人,",
+              "projectdesc": "複合媒材/客制飾品製作、鉤針編織，1.使用複合式媒材(例如UV膠、金屬、凝膠等)做出飾品。 2.鉤針編織",
+              "performanceContent": "複合媒材飾品工藝,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -6788,24 +6778,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "waitlist": [
             {
               "headShot": null,
-              "buskerName": "陳苡瑄",
-              "buskerStageName": "陳苡瑄",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "複合媒材/客制飾品製作、鉤針編織，1.使用複合式媒材(例如UV膠、金屬、凝膠等)做出飾品。 2.鉤針編織",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
               "buskerName": "杉山大明",
               "buskerStageName": "大明◎Hiroaki_EN",
               "performancetype": "Visual Arts",
@@ -6814,14 +6786,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "依據對客人的印象及感覺，畫出給客人的獨一無二畫作。",
               "performanceContent": "水彩,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr2026211113811_6.jpg",
@@ -6833,14 +6805,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "似源繪、抽象畫",
               "projectdesc": "似源繪：一對一的方式與客人對話，現場為每位客人畫出屬於自己的獨一無二的抽象畫。",
               "performanceContent": "水彩,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
