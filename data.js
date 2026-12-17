@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-17T01:16:24.254422",
+  "updatedAt": "2026-12-17T11:31:21.792600",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -5790,7 +5790,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 36,
         "totalArtists": 40,
-        "artistsWithPhoto": 35,
+        "artistsWithPhoto": 34,
         "starArtists": 0,
         "ximenArtists": 28,
         "xinyiArtists": 12
@@ -6036,15 +6036,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2025227161245.jpg",
-              "buskerName": "陳金佑",
+              "headShot": null,
+              "buskerName": "林鐵成",
               "buskerStageName": null,
               "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "吹糖,",
+              "performanceItem": "其他-工藝藝術類,創意手作,",
+              "performanceSubItem": "複合媒材飾品工藝,編織,造型吸管,",
               "project": "",
-              "projectdesc": "傳統口吹式吹糖；新式吹管吹糖",
-              "performanceContent": "吹糖,",
+              "projectdesc": "研習...傳承阿公阿嬤時代的\"台灣本土文化\"~草、竹編織手藝，再從新研發~運用多媒材(吸管、塑膠管、緞帶、打包帶...等，手作造型)，可吸、吹、玩、樂、賞...!增添生活樂趣!",
+              "performanceContent": "複合媒材飾品工藝,編織,造型吸管,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -6055,24 +6055,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "林鐵成",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,編織,造型吸管,",
-              "project": "",
-              "projectdesc": "研習...傳承阿公阿嬤時代的\"台灣本土文化\"~草、竹編織手藝，再從新研發~運用多媒材(吸管、塑膠管、緞帶、打包帶...等，手作造型)，可吸、吹、玩、樂、賞...!增添生活樂趣!",
-              "performanceContent": "複合媒材飾品工藝,編織,造型吸管,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025225105215.jpg",
               "buskerName": "仇春英",
               "buskerStageName": null,
@@ -6082,13 +6064,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "運用吸管做出動物、植物造型",
               "performanceContent": "造型吸管,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
