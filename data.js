@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-19T10:32:09.537262",
+  "updatedAt": "2026-12-19T22:43:51.449617",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -8855,7 +8855,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 15,
         "totalArtists": 17,
-        "artistsWithPhoto": 14,
+        "artistsWithPhoto": 15,
         "starArtists": 0,
         "ximenArtists": 11,
         "xinyiArtists": 6
@@ -9572,14 +9572,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "王泳心",
-              "buskerStageName": "墨知",
+              "headShot": "bkr20260529152917_6.jpeg",
+              "buskerName": "楊竣富",
+              "buskerStageName": "富",
               "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,繪畫,",
+              "performanceItem": "繪畫,",
               "performanceSubItem": "Q版漫畫/似顏繪,",
               "project": "",
-              "projectdesc": "現場似顏繪Q版人像 為現場遊客觀光客繪製人像紀念",
+              "projectdesc": "現場客制化插畫似顏繪",
               "performanceContent": "Q版漫畫/似顏繪,",
               "bulletinRank": 1,
               "viewname": 2,
@@ -9591,24 +9591,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20260529152917_6.jpeg",
-              "buskerName": "楊竣富",
-              "buskerStageName": "富",
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "現場客制化插畫似顏繪",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20261216070000.jpg",
               "buskerName": "葉芳誌",
               "buskerStageName": "US手工坊",
@@ -9618,13 +9600,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
               "performanceContent": "金屬工藝,鋁線創作,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
