@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-20T10:42:51.463214",
+  "updatedAt": "2026-12-20T23:00:48.426830",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -1441,12 +1441,82 @@ window.INITIAL_BUSKER_FULL_DATA = {
   ],
   "timeSlots": [
     {
+      "placetimeRid": 164,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 101,
+      "placetimeLocationrid": null,
+      "placetimeName": "晚上1800-2200",
+      "placetimeStime": "18:00",
+      "placetimeEtime": "22:00",
+      "placetimeDesc": null,
+      "placetimeSort": 99,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
       "placetimeRid": 165,
       "placetimeDel": 0,
       "placetimeState": null,
       "placetimePlacerid": 102,
       "placetimeLocationrid": null,
       "placetimeName": "晚上1800-2200",
+      "placetimeStime": "18:00",
+      "placetimeEtime": "22:00",
+      "placetimeDesc": null,
+      "placetimeSort": 99,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 171,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "下午1330-1730",
+      "placetimeStime": "13:30",
+      "placetimeEtime": "17:30",
+      "placetimeDesc": null,
+      "placetimeSort": 1,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 172,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "晚上1800-2200",
+      "placetimeStime": "18:00",
+      "placetimeEtime": "22:00",
+      "placetimeDesc": null,
+      "placetimeSort": 2,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 196,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "下午1330-1730街藝之星限定",
+      "placetimeStime": "13:30",
+      "placetimeEtime": "17:30",
+      "placetimeDesc": null,
+      "placetimeSort": 99,
+      "placetimeH": 1,
+      "placetimeBustar": 0
+    },
+    {
+      "placetimeRid": 197,
+      "placetimeDel": 0,
+      "placetimeState": null,
+      "placetimePlacerid": 104,
+      "placetimeLocationrid": null,
+      "placetimeName": "下午1800-2200街藝之星限定",
       "placetimeStime": "18:00",
       "placetimeEtime": "22:00",
       "placetimeDesc": null,
@@ -1516,10 +1586,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-19",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 41,
-        "artistsWithPhoto": 33,
+        "totalArtists": 42,
+        "artistsWithPhoto": 34,
         "starArtists": 3,
-        "ximenArtists": 26,
+        "ximenArtists": 27,
         "xinyiArtists": 15
       },
       "schedule": [
@@ -1531,9 +1601,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "D點-表演藝術類(非音樂類)街藝之星",
           "venueSubname": "武昌街二段39號屈臣氏廣場變電箱前",
           "timeRid": 164,
-          "timeName": "時段164",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202548134033.jpg",
@@ -1603,9 +1673,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "3號點-街藝之星",
           "venueSubname": "漢中街H&amp;M騎樓第2根柱子前",
           "timeRid": 164,
-          "timeName": "時段164",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202512314423.jpg",
@@ -1708,9 +1778,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": null,
@@ -1778,9 +1848,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025227161245.jpg",
@@ -1847,9 +1917,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025227161245.jpg",
@@ -1916,9 +1986,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -1986,9 +2056,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": null,
@@ -2056,9 +2126,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202556142853.jpg",
@@ -2125,9 +2195,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202553163543_6.jpg",
@@ -2176,9 +2246,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr20243200262_6.jpeg",
@@ -2208,9 +2278,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20243200262_6.jpeg",
@@ -2259,9 +2329,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -2310,9 +2380,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025212102158.jpg",
@@ -3378,7 +3448,25 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "下午1330-1730",
           "timeStart": "13:30",
           "timeEnd": "17:30",
-          "artists": [],
+          "artists": [
+            {
+              "headShot": "bkr2025314141314.jpg",
+              "buskerName": "林朱音",
+              "buskerStageName": null,
+              "performancetype": "Visual Arts、Craft Arts",
+              "performanceItem": "繪畫,攝影,創意手作,",
+              "performanceSubItem": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
+              "project": "",
+              "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
+              "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
           "waitlist": []
         },
         {
@@ -3604,10 +3692,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-20",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 39,
-        "artistsWithPhoto": 33,
+        "totalArtists": 40,
+        "artistsWithPhoto": 34,
         "starArtists": 0,
-        "ximenArtists": 27,
+        "ximenArtists": 28,
         "xinyiArtists": 12
       },
       "schedule": [
@@ -3619,9 +3707,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025225134335.jpg",
@@ -3708,9 +3796,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20261113213627_6.jpg",
@@ -3777,9 +3865,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": null,
@@ -3846,9 +3934,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -3897,9 +3985,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -3968,9 +4056,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025102152613.jpg",
@@ -4057,9 +4145,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202556142853.jpg",
@@ -4126,9 +4214,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202511711654.jpg",
@@ -4177,9 +4265,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr20243200262_6.jpeg",
@@ -4228,9 +4316,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -4279,9 +4367,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025211141934.jpg",
@@ -4348,9 +4436,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025212102158.jpg",
@@ -5000,8 +5088,63 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
-          "waitlist": []
+          "artists": [
+            {
+              "headShot": "bkr20261216070000.jpg",
+              "buskerName": "葉芳誌",
+              "buskerStageName": "US手工坊",
+              "performancetype": "Craft Arts",
+              "performanceItem": "創意手作,",
+              "performanceSubItem": "金屬工藝,鋁線創作,",
+              "project": "",
+              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
+              "performanceContent": "金屬工藝,鋁線創作,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr20261209133000.jpg",
+              "buskerName": "張佳琪",
+              "buskerStageName": "Nasume娜蘇米",
+              "performancetype": "Craft Arts",
+              "performanceItem": "創意手作,",
+              "performanceSubItem": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
+              "project": null,
+              "projectdesc": "金屬雕塑結合花藝作品\r\n現場鋁線折字(中文、英文、日文、韓文)，鋁線造形鑰匙圈、客製化服務指定樣式、飾品設計(項鍊、手鋉、耳環等)、文具用品創作(迴紋針、名片架、文件夾等)。金屬造形結合花藝作品。",
+              "performanceContent": "複合媒材飾品工藝,鋁線創作,金屬工藝,",
+              "bulletinRank": 2,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false,
+              "waitlistRank": "備1"
+            },
+            {
+              "headShot": "bkr202571313312_6.jpg",
+              "buskerName": "謝宏昀",
+              "buskerStageName": null,
+              "performancetype": "Craft Arts",
+              "performanceItem": "其他-工藝藝術類,",
+              "performanceSubItem": "",
+              "project": "鋁線工藝",
+              "projectdesc": "鋁線工藝",
+              "performanceContent": "鋁線工藝",
+              "bulletinRank": 3,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false,
+              "waitlistRank": "備2"
+            }
+          ]
         },
         {
           "placeRid": 1,
@@ -5679,9 +5822,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260806235900_6.jpg",
@@ -5767,9 +5910,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -5818,9 +5961,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -5850,9 +5993,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -5919,9 +6062,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -6444,10 +6587,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-22",
       "stats": {
         "totalSlots": 13,
-        "totalArtists": 14,
-        "artistsWithPhoto": 11,
+        "totalArtists": 15,
+        "artistsWithPhoto": 12,
         "starArtists": 0,
-        "ximenArtists": 9,
+        "ximenArtists": 10,
         "xinyiArtists": 5
       },
       "schedule": [
@@ -6459,9 +6602,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260915195121_6.jpg",
@@ -6548,9 +6691,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -6599,9 +6742,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -6631,9 +6774,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260727003510_6.png",
@@ -6700,9 +6843,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -6838,8 +6981,45 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
-          "waitlist": []
+          "artists": [
+            {
+              "headShot": "bkr202552112440_6.png",
+              "buskerName": "邱均",
+              "buskerStageName": null,
+              "performancetype": "Visual Arts",
+              "performanceItem": "其他-視覺藝術類,繪畫,",
+              "performanceSubItem": "Q版漫畫/似顏繪,",
+              "project": "",
+              "projectdesc": "似顏繪插畫",
+              "performanceContent": "Q版漫畫/似顏繪,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr20251110184823.jpg",
+              "buskerName": "孫上筑",
+              "buskerStageName": "Sun",
+              "performancetype": "Craft Arts",
+              "performanceItem": "創意手作,",
+              "performanceSubItem": "複合媒材飾品工藝,",
+              "project": "",
+              "projectdesc": "現場製作珍珠，礦石，串珠飾品。\n純銀，14KGF金屬複合式媒材以及礦石珠寶飾品客製化。\n接受維修及來料加工訂製。",
+              "performanceContent": "複合媒材飾品工藝,",
+              "bulletinRank": 2,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false,
+              "waitlistRank": "備1"
+            }
+          ]
         },
         {
           "placeRid": 1,
@@ -7185,9 +7365,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20263318537.jpg",
@@ -7254,9 +7434,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -7305,9 +7485,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -7337,9 +7517,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -7880,10 +8060,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-24",
       "stats": {
         "totalSlots": 15,
-        "totalArtists": 16,
-        "artistsWithPhoto": 14,
+        "totalArtists": 17,
+        "artistsWithPhoto": 16,
         "starArtists": 0,
-        "ximenArtists": 10,
+        "ximenArtists": 11,
         "xinyiArtists": 6
       },
       "schedule": [
@@ -7895,9 +8075,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20241114124158_6.png",
@@ -7964,9 +8144,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -8033,9 +8213,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20254151872_6.jpg",
@@ -8065,29 +8245,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
-            {
-              "headShot": null,
-              "buskerName": "林鐵成",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,編織,造型吸管,",
-              "project": "",
-              "projectdesc": "研習...傳承阿公阿嬤時代的\"台灣本土文化\"~草、竹編織手藝，再從新研發~運用多媒材(吸管、塑膠管、緞帶、打包帶...等，手作造型)，可吸、吹、玩、樂、賞...!增添生活樂趣!",
-              "performanceContent": "複合媒材飾品工藝,編織,造型吸管,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
             {
               "headShot": "bkr202553163543_6.jpg",
               "buskerName": "何昆益",
@@ -8098,15 +8259,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "清水模混凝土工藝、彩繪",
               "projectdesc": "清水模混凝土工藝、彩繪",
               "performanceContent": "清水模混凝土工藝、彩繪",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -8116,9 +8277,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20243200262_6.jpeg",
@@ -8185,9 +8346,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025225105215.jpg",
@@ -8596,8 +8757,45 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
-          "waitlist": []
+          "artists": [
+            {
+              "headShot": "bkr20260529152917_6.jpeg",
+              "buskerName": "楊竣富",
+              "buskerStageName": "富",
+              "performancetype": "Visual Arts",
+              "performanceItem": "繪畫,",
+              "performanceSubItem": "Q版漫畫/似顏繪,",
+              "project": "",
+              "projectdesc": "現場客制化插畫似顏繪",
+              "performanceContent": "Q版漫畫/似顏繪,",
+              "bulletinRank": 1,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr20261216070000.jpg",
+              "buskerName": "葉芳誌",
+              "buskerStageName": "US手工坊",
+              "performancetype": "Craft Arts",
+              "performanceItem": "創意手作,",
+              "performanceSubItem": "金屬工藝,鋁線創作,",
+              "project": "",
+              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
+              "performanceContent": "金屬工藝,鋁線創作,",
+              "bulletinRank": 2,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false,
+              "waitlistRank": "備1"
+            }
+          ]
         },
         {
           "placeRid": 1,
@@ -8707,10 +8905,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-25",
       "stats": {
         "totalSlots": 36,
-        "totalArtists": 43,
-        "artistsWithPhoto": 37,
+        "totalArtists": 44,
+        "artistsWithPhoto": 39,
         "starArtists": 0,
-        "ximenArtists": 28,
+        "ximenArtists": 29,
         "xinyiArtists": 15
       },
       "schedule": [
@@ -8722,9 +8920,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202510811529.jpg",
@@ -8846,9 +9044,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -8935,9 +9133,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -9004,9 +9202,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025225105215.jpg",
@@ -9073,9 +9271,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -9162,9 +9360,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025102152613.jpg",
@@ -9251,9 +9449,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": null,
@@ -9320,9 +9518,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202553163543_6.jpg",
@@ -9389,9 +9587,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202511711654.jpg",
@@ -9458,9 +9656,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202552112440_6.png",
@@ -9527,9 +9725,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025211141934.jpg",
@@ -9596,9 +9794,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025211141934.jpg",
@@ -10471,15 +10669,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "楊采霓",
-              "buskerStageName": "Minina",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
+              "headShot": "bkr202521410934.jpg",
+              "buskerName": "陳璁叡",
+              "buskerStageName": null,
+              "performancetype": "Visual Arts",
+              "performanceItem": "繪畫,",
+              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
               "project": "",
-              "projectdesc": "手鏈、手串、飾品製作",
-              "performanceContent": "複合媒材飾品工藝,",
+              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
+              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -10490,24 +10688,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr202521410934.jpg",
-              "buskerName": "陳璁叡",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
-              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202532814651.jpg",
               "buskerName": "吳吉安",
               "buskerStageName": null,
@@ -10517,13 +10697,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "捏麵人",
               "performanceContent": "捏麵人,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -10559,24 +10739,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "楊采霓",
-              "buskerStageName": "Minina",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "手鏈、手串、飾品製作",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202532814651.jpg",
               "buskerName": "吳吉安",
               "buskerStageName": null,
@@ -10586,13 +10748,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "捏麵人",
               "performanceContent": "捏麵人,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -10778,8 +10940,45 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
-          "waitlist": []
+          "artists": [
+            {
+              "headShot": "bkr2025211141024.jpg",
+              "buskerName": "劉世淵",
+              "buskerStageName": "飾飾如藝",
+              "performancetype": "Visual Arts、Craft Arts",
+              "performanceItem": "繪畫,創意手作,",
+              "performanceSubItem": "彩繪,複合媒材飾品工藝,",
+              "project": "",
+              "projectdesc": "創意飾品與手繪幸福圖騰與藝術創作\n想藉由金屬複合媒材串起無限可能創作，發揮自由想像完成作品，利用天然石（素材）種子、不同技法表現創意，紀念商品。也可以在石頭上雕刻或彩繪、圖案或文字搭配，做成各式裝飾物品，圖形符號或文字藝術，親手繪製或淺刻速寫在不同物品、風格的塗鴉創作，勾勒當下美好的回憶。",
+              "performanceContent": "彩繪,複合媒材飾品工藝,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr2025612134310.jpg",
+              "buskerName": "張陸治",
+              "buskerStageName": "Lc",
+              "performancetype": "Visual Arts",
+              "performanceItem": "其他-視覺藝術類,繪畫,",
+              "performanceSubItem": "Q版漫畫/似顏繪,",
+              "project": "Caricature誇飾畫",
+              "projectdesc": "Caricature 誇飾畫、肖像繪圖",
+              "performanceContent": "Q版漫畫/似顏繪,",
+              "bulletinRank": 2,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false,
+              "waitlistRank": "備1"
+            }
+          ]
         },
         {
           "placeRid": 1,
@@ -11175,10 +11374,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-26",
       "stats": {
         "totalSlots": 37,
-        "totalArtists": 39,
-        "artistsWithPhoto": 36,
+        "totalArtists": 40,
+        "artistsWithPhoto": 38,
         "starArtists": 3,
-        "ximenArtists": 26,
+        "ximenArtists": 27,
         "xinyiArtists": 13
       },
       "schedule": [
@@ -11190,9 +11389,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "D點-表演藝術類(非音樂類)街藝之星",
           "venueSubname": "武昌街二段39號屈臣氏廣場變電箱前",
           "timeRid": 164,
-          "timeName": "時段164",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20254811492.jpg",
@@ -11262,9 +11461,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "3號點-街藝之星",
           "venueSubname": "漢中街H&amp;M騎樓第2根柱子前",
           "timeRid": 164,
-          "timeName": "時段164",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025212102718.jpg",
@@ -11348,9 +11547,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr20260618141523_6.jpg",
@@ -11417,9 +11616,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -11486,9 +11685,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210305.jpg",
@@ -11555,9 +11754,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -11643,9 +11842,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025102152613.jpg",
@@ -11732,9 +11931,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025227161245.jpg",
@@ -11801,9 +12000,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025227161245.jpg",
@@ -11870,9 +12069,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr20260727003510_6.png",
@@ -11939,9 +12138,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -12008,9 +12207,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025211141934.jpg",
@@ -12077,9 +12276,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025212102158.jpg",
@@ -12665,15 +12864,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "楊采霓",
-              "buskerStageName": "Minina",
+              "headShot": "bkr20261209133000.jpg",
+              "buskerName": "張佳琪",
+              "buskerStageName": "Nasume娜蘇米",
               "performancetype": "Craft Arts",
               "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "手鏈、手串、飾品製作",
-              "performanceContent": "複合媒材飾品工藝,",
+              "performanceSubItem": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
+              "project": null,
+              "projectdesc": "金屬雕塑結合花藝作品\r\n現場鋁線折字(中文、英文、日文、韓文)，鋁線造形鑰匙圈、客製化服務指定樣式、飾品設計(項鍊、手鋉、耳環等)、文具用品創作(迴紋針、名片架、文件夾等)。金屬造形結合花藝作品。",
+              "performanceContent": "複合媒材飾品工藝,鋁線創作,金屬工藝,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -12684,24 +12883,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20261209133000.jpg",
-              "buskerName": "張佳琪",
-              "buskerStageName": "Nasume娜蘇米",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
-              "project": null,
-              "projectdesc": "金屬雕塑結合花藝作品\r\n現場鋁線折字(中文、英文、日文、韓文)，鋁線造形鑰匙圈、客製化服務指定樣式、飾品設計(項鍊、手鋉、耳環等)、文具用品創作(迴紋針、名片架、文件夾等)。金屬造形結合花藝作品。",
-              "performanceContent": "複合媒材飾品工藝,鋁線創作,金屬工藝,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": null,
               "buskerName": "涂安憶",
               "buskerStageName": "Ann",
@@ -12711,13 +12892,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "彩色鋁線現場製作圖案",
               "performanceContent": "鋁線創作,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -12751,26 +12932,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "楊采霓",
-              "buskerStageName": "Minina",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "手鏈、手串、飾品製作",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -13290,7 +13452,25 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "下午1330-1730",
           "timeStart": "13:30",
           "timeEnd": "17:30",
-          "artists": [],
+          "artists": [
+            {
+              "headShot": "bkr202532814651.jpg",
+              "buskerName": "吳吉安",
+              "buskerStageName": null,
+              "performancetype": "Craft Arts",
+              "performanceItem": "傳統工藝,",
+              "performanceSubItem": "捏麵人,",
+              "project": "",
+              "projectdesc": "捏麵人",
+              "performanceContent": "捏麵人,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
           "waitlist": []
         },
         {
@@ -13401,10 +13581,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-27",
       "stats": {
         "totalSlots": 37,
-        "totalArtists": 42,
-        "artistsWithPhoto": 37,
+        "totalArtists": 43,
+        "artistsWithPhoto": 38,
         "starArtists": 0,
-        "ximenArtists": 29,
+        "ximenArtists": 30,
         "xinyiArtists": 13
       },
       "schedule": [
@@ -13416,9 +13596,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": null,
@@ -13504,9 +13684,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20261113213627_6.jpg",
@@ -13573,9 +13753,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -13642,9 +13822,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -13711,9 +13891,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025218103625.jpg",
@@ -13800,9 +13980,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025218103625.jpg",
@@ -13889,9 +14069,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025225105215.jpg",
@@ -13958,9 +14138,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202586102724.jpg",
@@ -14027,9 +14207,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -14096,9 +14276,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -14147,9 +14327,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025211141934.jpg",
@@ -14216,9 +14396,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 171,
-          "timeName": "時段171",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "下午1330-1730",
+          "timeStart": "13:30",
+          "timeEnd": "17:30",
           "artists": [
             {
               "headShot": "bkr2025212102158.jpg",
@@ -14487,23 +14667,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20257817554.jpg",
-              "buskerName": "莊維安",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "特技類,",
-              "performanceSubItem": "倒立,",
-              "project": "",
-              "projectdesc": "倒立",
-              "performanceContent": "倒立,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            },
-            {
               "headShot": "bkr2026127175752.jpg",
               "buskerName": "唐敬翔",
               "buskerStageName": null,
@@ -14536,9 +14699,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "placeRid": 1,
               "district": "西門町",
               "isStar": false
-            }
-          ],
-          "waitlist": [
+            },
             {
               "headShot": "bkr202542814340.jpg",
               "buskerName": "賴郁夫",
@@ -14549,14 +14710,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "水晶球、八字環、龍棍、頂專、武幻、呼拉圈、立方體、丟球、poi、溜溜球、扯鈴、大環",
               "projectdesc": "水晶球、八字環、龍棍、頂專、武幻、呼拉圈、立方體、丟球、poi、溜溜球、扯鈴、大環",
               "performanceContent": "水晶球、八字環 大環",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202659163426_6.jpeg",
               "buskerName": "黃萱宸",
@@ -14567,13 +14729,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "呼拉圈特技",
               "performanceContent": "花式呼拉圈,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -15578,7 +15740,25 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
+          "artists": [
+            {
+              "headShot": "bkr202512314423.jpg",
+              "buskerName": "劉佳鑫",
+              "buskerStageName": "少威w手作木刻畫",
+              "performancetype": "Visual Arts、Craft Arts",
+              "performanceItem": "繪畫,傳統工藝,其他-工藝藝術類,",
+              "performanceSubItem": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
+              "project": "針織刺繡工藝",
+              "projectdesc": "視覺藝術類： 似顏繪   \r\n工藝藝術類： 寵物木刻及皮雕、手繪包(皮燒工藝)、針織刺繡工藝。",
+              "performanceContent": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
+              "bulletinRank": 1,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
           "waitlist": []
         },
         {
@@ -15768,9 +15948,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20263212217_6.jpeg",
@@ -15877,9 +16057,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210305.jpg",
@@ -15928,9 +16108,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -15960,9 +16140,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -16029,9 +16209,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -16572,10 +16752,10 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-29",
       "stats": {
         "totalSlots": 13,
-        "totalArtists": 15,
-        "artistsWithPhoto": 11,
+        "totalArtists": 16,
+        "artistsWithPhoto": 12,
         "starArtists": 0,
-        "ximenArtists": 9,
+        "ximenArtists": 10,
         "xinyiArtists": 6
       },
       "schedule": [
@@ -16587,9 +16767,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -16675,9 +16855,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -16726,9 +16906,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -16758,9 +16938,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20243200262_6.jpeg",
@@ -16827,9 +17007,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -17307,7 +17487,25 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeName": "晚上1800-2200",
           "timeStart": "18:00",
           "timeEnd": "22:00",
-          "artists": [],
+          "artists": [
+            {
+              "headShot": "bkr202532814651.jpg",
+              "buskerName": "吳吉安",
+              "buskerStageName": null,
+              "performancetype": "Craft Arts",
+              "performanceItem": "傳統工藝,",
+              "performanceSubItem": "捏麵人,",
+              "project": "",
+              "projectdesc": "捏麵人",
+              "performanceContent": "捏麵人,",
+              "bulletinRank": 1,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 1,
+              "district": "西門町",
+              "isStar": false
+            }
+          ],
           "waitlist": []
         }
       ]
@@ -17331,9 +17529,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260618183932_6.jpeg",
@@ -17400,9 +17598,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202521210296.jpg",
@@ -17451,9 +17649,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -17483,9 +17681,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -18044,11 +18242,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "date": "2026-12-31",
       "stats": {
         "totalSlots": 15,
-        "totalArtists": 16,
-        "artistsWithPhoto": 13,
+        "totalArtists": 17,
+        "artistsWithPhoto": 14,
         "starArtists": 0,
         "ximenArtists": 11,
-        "xinyiArtists": 5
+        "xinyiArtists": 6
       },
       "schedule": [
         {
@@ -18059,9 +18257,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "A點-表演藝術類(僅開放音樂類展演)(不予開放現場候補)",
           "venueSubname": "新光三越 A4 後段(面向BELLAVITA)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr202592154038_6.jpg",
@@ -18128,9 +18326,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "1號點",
           "venueSubname": "新光三越A4前段(面燈柱編號051左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": null,
@@ -18197,9 +18395,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "2號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面左側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20261216070000.jpg",
@@ -18248,11 +18446,66 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "4號點",
           "venueSubname": "BELLAVITA前段(燈柱編號051對面右側)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
-          "artists": [],
-          "waitlist": []
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
+          "artists": [
+            {
+              "headShot": "bkr202556142853.jpg",
+              "buskerName": "周家奷",
+              "buskerStageName": "千千",
+              "performancetype": "Craft Arts",
+              "performanceItem": "創意手作,其他-工藝藝術類,",
+              "performanceSubItem": "編織,",
+              "project": "永生花包裝設計",
+              "projectdesc": "創意手作編織鉤織可以30分鐘完成作品、現場10分鐘內編織花束包裝設計、香皂永生花束包裝設計",
+              "performanceContent": "編織,永生花包裝設計",
+              "bulletinRank": 1,
+              "viewname": 2,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false
+            }
+          ],
+          "waitlist": [
+            {
+              "headShot": "bkr202511711654.jpg",
+              "buskerName": "黃孟偉",
+              "buskerStageName": null,
+              "performancetype": "Performing Arts、Craft Arts",
+              "performanceItem": "其他-表演藝術類,創意手作,",
+              "performanceSubItem": "氣球秀,造型氣球,",
+              "project": "",
+              "projectdesc": "造型氣球/氣球秀",
+              "performanceContent": "造型氣球,",
+              "bulletinRank": 2,
+              "viewname": 0,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false,
+              "waitlistRank": "備1"
+            },
+            {
+              "headShot": "bkr202553163543_6.jpg",
+              "buskerName": "何昆益",
+              "buskerStageName": null,
+              "performancetype": "Visual Arts、Craft Arts",
+              "performanceItem": "其他-視覺藝術類,其他-工藝藝術類,",
+              "performanceSubItem": "",
+              "project": "清水模混凝土工藝、彩繪",
+              "projectdesc": "清水模混凝土工藝、彩繪",
+              "performanceContent": "清水模混凝土工藝、彩繪",
+              "bulletinRank": 3,
+              "viewname": 1,
+              "isGroup": null,
+              "placeRid": 104,
+              "district": "信義區",
+              "isStar": false,
+              "waitlistRank": "備2"
+            }
+          ]
         },
         {
           "placeRid": 104,
@@ -18262,9 +18515,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "5號點",
           "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr20260613230001.jpg",
@@ -18331,9 +18584,9 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "venueName": "6號點",
           "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
           "timeRid": 172,
-          "timeName": "時段172",
-          "timeStart": "",
-          "timeEnd": "",
+          "timeName": "晚上1800-2200",
+          "timeStart": "18:00",
+          "timeEnd": "22:00",
           "artists": [
             {
               "headShot": "bkr2025212102158.jpg",
