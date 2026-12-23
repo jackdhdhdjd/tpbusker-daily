@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-23T00:07:30.119388",
+  "updatedAt": "2026-12-23T12:03:38.610802",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -6188,11 +6188,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-26": {
       "date": "2026-12-26",
       "stats": {
-        "totalSlots": 37,
-        "totalArtists": 39,
-        "artistsWithPhoto": 37,
+        "totalSlots": 36,
+        "totalArtists": 38,
+        "artistsWithPhoto": 36,
         "starArtists": 3,
-        "ximenArtists": 26,
+        "ximenArtists": 25,
         "xinyiArtists": 13
       },
       "schedule": [
@@ -8124,38 +8124,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 1,
           "district": "西門町",
           "isStar": false,
-          "venueRid": 14,
-          "venueName": "8號點",
-          "venueSubname": "武昌街二段(變電箱旁)獅子林大樓前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr202512314423.jpg",
-              "buskerName": "劉佳鑫",
-              "buskerStageName": "少威w手作木刻畫",
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "繪畫,傳統工藝,其他-工藝藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
-              "project": "針織刺繡工藝",
-              "projectdesc": "視覺藝術類： 似顏繪   \r\n工藝藝術類： 寵物木刻及皮雕、手繪包(皮燒工藝)、針織刺繡工藝。",
-              "performanceContent": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
           "venueRid": 15,
           "venueName": "9號點",
           "venueSubname": "武昌街二段(武西旗31旁)",
@@ -9529,25 +9497,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             },
             {
-              "headShot": "bkr20260601030001.jpg",
-              "buskerName": "陳詩軒",
-              "buskerStageName": "HSUAN",
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,特技類,舞蹈類,",
-              "performanceSubItem": "歌唱,倒立,特技/花式武術,舞蹈,",
-              "project": null,
-              "projectdesc": "當代舞蹈、特技、高椅倒立、唱歌",
-              "performanceContent": "倒立,",
-              "bulletinRank": 1,
-              "viewname": 1,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025411115253.jpg",
               "buskerName": "梁瑀軒",
               "buskerStageName": null,
@@ -9557,15 +9506,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "呼啦圈特技",
               "performanceContent": "花式呼拉圈,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -11784,25 +11733,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             },
             {
-              "headShot": "bkr20257414911.jpg",
-              "buskerName": "吳仕凡",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "特技類,",
-              "performanceSubItem": "獨輪車,雜耍,",
-              "project": "",
-              "projectdesc": "獨輪車踢碗(特技)",
-              "performanceContent": "獨輪車,雜耍,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20260603150001.jpg",
               "buskerName": "姜乃文",
               "buskerStageName": "偉恩",
@@ -11812,15 +11742,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "軟功",
               "projectdesc": "水晶球、軟功、水流星",
               "performanceContent": "水晶球,流星球,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
