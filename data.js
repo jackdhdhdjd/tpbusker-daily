@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-23T12:03:38.610802",
+  "updatedAt": "2026-12-23T23:56:14.808177",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -10587,12 +10587,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-28": {
       "date": "2026-12-28",
       "stats": {
-        "totalSlots": 13,
-        "totalArtists": 15,
+        "totalSlots": 12,
+        "totalArtists": 14,
         "artistsWithPhoto": 12,
         "starArtists": 0,
         "ximenArtists": 10,
-        "xinyiArtists": 5
+        "xinyiArtists": 4
       },
       "schedule": [
         {
@@ -10717,8 +10717,8 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr202521210305.jpg",
-              "buskerName": "向博熙",
+              "headShot": "bkr202521210296.jpg",
+              "buskerName": "楊雅嵐",
               "buskerStageName": "楓牛革",
               "performancetype": "Craft Arts",
               "performanceItem": "創意手作,傳統工藝,",
@@ -10734,26 +10734,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr202521210296.jpg",
-              "buskerName": "楊雅嵐",
-              "buskerStageName": "楓牛革",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,傳統工藝,",
-              "performanceSubItem": "複合媒材飾品工藝,皮雕,",
-              "project": "",
-              "projectdesc": "手工皮件製作與現場製作皮件作品",
-              "performanceContent": "複合媒材飾品工藝,皮雕,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -10855,38 +10836,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "waitlistRank": "備2"
             }
           ]
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 309,
-          "venueName": "6號點",
-          "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "張安和",
-              "buskerStageName": "有路安",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "氣球互動表演、造型氣球",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -11406,12 +11355,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-29": {
       "date": "2026-12-29",
       "stats": {
-        "totalSlots": 13,
-        "totalArtists": 16,
+        "totalSlots": 12,
+        "totalArtists": 15,
         "artistsWithPhoto": 12,
         "starArtists": 0,
         "ximenArtists": 10,
-        "xinyiArtists": 6
+        "xinyiArtists": 5
       },
       "schedule": [
         {
@@ -11653,38 +11602,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "waitlistRank": "備2"
             }
           ]
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 309,
-          "venueName": "6號點",
-          "venueSubname": "BELLAVITA前側(右側，面向新光三越A4)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": null,
-              "buskerName": "張安和",
-              "buskerStageName": "有路安",
-              "performancetype": "Performing Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,創意手作,",
-              "performanceSubItem": "氣球秀,造型氣球,",
-              "project": "",
-              "projectdesc": "氣球互動表演、造型氣球",
-              "performanceContent": "造型氣球,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
         },
         {
           "placeRid": 1,
