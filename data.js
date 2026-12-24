@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-24T12:13:08.644983",
+  "updatedAt": "2026-12-24T23:52:58.317501",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -7528,11 +7528,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-27": {
       "date": "2026-12-27",
       "stats": {
-        "totalSlots": 37,
-        "totalArtists": 43,
-        "artistsWithPhoto": 38,
+        "totalSlots": 36,
+        "totalArtists": 42,
+        "artistsWithPhoto": 37,
         "starArtists": 0,
-        "ximenArtists": 30,
+        "ximenArtists": 29,
         "xinyiArtists": 13
       },
       "schedule": [
@@ -9613,38 +9613,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
               "bulletinRank": 1,
               "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
-          "venueRid": 14,
-          "venueName": "8號點",
-          "venueSubname": "武昌街二段(變電箱旁)獅子林大樓前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr202512314423.jpg",
-              "buskerName": "劉佳鑫",
-              "buskerStageName": "少威w手作木刻畫",
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "繪畫,傳統工藝,其他-工藝藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
-              "project": "針織刺繡工藝",
-              "projectdesc": "視覺藝術類： 似顏繪   \r\n工藝藝術類： 寵物木刻及皮雕、手繪包(皮燒工藝)、針織刺繡工藝。",
-              "performanceContent": "Q版漫畫/似顏繪,燒烙畫,木雕,皮雕,",
-              "bulletinRank": 1,
-              "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
