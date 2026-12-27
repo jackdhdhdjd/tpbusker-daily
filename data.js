@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-27T11:39:37.006779",
+  "updatedAt": "2026-12-27T23:27:02.045022",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -9007,7 +9007,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 41,
         "totalArtists": 45,
-        "artistsWithPhoto": 39,
+        "artistsWithPhoto": 40,
         "starArtists": 0,
         "ximenArtists": 28,
         "xinyiArtists": 17
@@ -9717,24 +9717,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202521210305.jpg",
               "buskerName": "向博熙",
               "buskerStageName": "楓牛革",
@@ -9744,13 +9726,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "手工皮件製作與現場製作皮件作品",
               "performanceContent": "複合媒材飾品工藝,皮雕,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -9767,25 +9749,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20261102180000.jpg",
               "buskerName": "李雙",
               "buskerStageName": "香香又色色的",
@@ -9795,14 +9758,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "現場速寫似顏繪、Cosplay彈奏烏克麗麗",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202521210305.jpg",
               "buskerName": "向博熙",
@@ -9813,13 +9777,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "手工皮件製作與現場製作皮件作品",
               "performanceContent": "複合媒材飾品工藝,皮雕,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -10821,25 +10785,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025211141024.jpg",
               "buskerName": "劉世淵",
               "buskerStageName": "飾飾如藝",
@@ -10849,14 +10794,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "創意飾品與手繪幸福圖騰與藝術創作\n想藉由金屬複合媒材串起無限可能創作，發揮自由想像完成作品，利用天然石（素材）種子、不同技法表現創意，紀念商品。也可以在石頭上雕刻或彩繪、圖案或文字搭配，做成各式裝飾物品，圖形符號或文字藝術，親手繪製或淺刻速寫在不同物品、風格的塗鴉創作，勾勒當下美好的回憶。",
               "performanceContent": "彩繪,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2025612134310.jpg",
               "buskerName": "張陸治",
@@ -10867,13 +10813,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "Caricature誇飾畫",
               "projectdesc": "Caricature 誇飾畫、肖像繪圖",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -10909,24 +10855,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025612134310.jpg",
               "buskerName": "張陸治",
               "buskerStageName": "Lc",
@@ -10936,13 +10864,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "Caricature誇飾畫",
               "projectdesc": "Caricature 誇飾畫、肖像繪圖",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -11619,24 +11547,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr202531714037.jpg",
-              "buskerName": "李灌晏",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,弦樂器類,",
-              "performanceSubItem": "歌唱,吉他,",
-              "project": "",
-              "projectdesc": "吉他彈唱、歌唱",
-              "performanceContent": "歌唱,吉他,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20255260190_6.jpg",
               "buskerName": "黃大維",
               "buskerStageName": "大大",
@@ -11646,14 +11556,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "歌唱(伴奏帶)、吉他、木箱鼓",
               "performanceContent": "歌唱,木箱鼓,吉他,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr202564142421_6.jpg",
@@ -11665,14 +11575,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "吉他、歌唱",
               "projectdesc": "吉他、歌唱",
               "performanceContent": "歌唱,木箱鼓,吉他,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr202511219327_6.jpeg",
@@ -11684,14 +11594,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他、木箱鼓、歌唱",
               "performanceContent": "歌唱,木箱鼓,吉他,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr20257623530_6.png",
@@ -11703,14 +11613,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "歌唱(伴奏帶)、烏克麗麗、吉他",
               "performanceContent": "歌唱,木箱鼓,吉他,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -12278,24 +12188,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "信義區",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -13147,25 +13039,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "artists": [
             {
               "headShot": null,
-              "buskerName": "邱羽綺",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "複合媒材配件飾品手作，以天然石或利用各式複合媒材及金屬配件，串珠編織手法設計做成各種飾品。（可現場客製）",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": null,
               "buskerName": "王泳心",
               "buskerStageName": "墨知",
               "performancetype": "Visual Arts",
@@ -13174,15 +13047,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "現場似顏繪Q版人像 為現場遊客觀光客繪製人像紀念",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -13347,24 +13220,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -13416,24 +13271,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -13450,25 +13287,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025212102718.jpg",
-              "buskerName": "何永欽",
-              "buskerStageName": "阿嚕咪",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "鋁線折字、金屬工藝、手作串珠、複合媒材創意飾品/吊飾",
-              "performanceContent": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2026112165817.jpg",
               "buskerName": "甯其正",
               "buskerStageName": "甯正在畫畫 NOW",
@@ -13478,14 +13296,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "街頭速畫美學，現場客製肖像漫畫、木雕電烙畫，黏土公仔捏塑、立體工藝。",
               "performanceContent": "素描,燒烙畫,黏土創作,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2026224141250.jpg",
               "buskerName": "林子鈞",
@@ -13496,13 +13315,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "似顏繪速寫",
               "performanceContent": "Q版漫畫/似顏繪,素描,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -13956,7 +13775,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 41,
         "totalArtists": 46,
-        "artistsWithPhoto": 38,
+        "artistsWithPhoto": 40,
         "starArtists": 0,
         "ximenArtists": 27,
         "xinyiArtists": 19
@@ -14773,24 +14592,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "信義區",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -15744,25 +15545,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "邱羽綺",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "複合媒材配件飾品手作，以天然石或利用各式複合媒材及金屬配件，串珠編織手法設計做成各種飾品。（可現場客製）",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2026224141250.jpg",
               "buskerName": "林子鈞",
               "buskerStageName": "墨非",
@@ -15772,15 +15554,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "似顏繪速寫",
               "performanceContent": "Q版漫畫/似顏繪,素描,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -15910,25 +15692,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025211141024.jpg",
               "buskerName": "劉世淵",
               "buskerStageName": "飾飾如藝",
@@ -15938,14 +15701,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "創意飾品與手繪幸福圖騰與藝術創作\n想藉由金屬複合媒材串起無限可能創作，發揮自由想像完成作品，利用天然石（素材）種子、不同技法表現創意，紀念商品。也可以在石頭上雕刻或彩繪、圖案或文字搭配，做成各式裝飾物品，圖形符號或文字藝術，親手繪製或淺刻速寫在不同物品、風格的塗鴉創作，勾勒當下美好的回憶。",
               "performanceContent": "彩繪,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2026112165817.jpg",
               "buskerName": "甯其正",
@@ -15956,13 +15720,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "街頭速畫美學，現場客製肖像漫畫、木雕電烙畫，黏土公仔捏塑、立體工藝。",
               "performanceContent": "素描,燒烙畫,黏土創作,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -16065,24 +15829,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -16131,15 +15877,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2025212102718.jpg",
-              "buskerName": "何永欽",
-              "buskerStageName": "阿嚕咪",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
+              "headShot": "bkr2025212102521.jpg",
+              "buskerName": "張明文",
+              "buskerStageName": "Alumi",
+              "performancetype": "Visual Arts、Craft Arts",
+              "performanceItem": "其他-視覺藝術類,其他-工藝藝術類,繪畫,創意手作,",
+              "performanceSubItem": "Q版漫畫/似顏繪,燒烙畫,編織,複合媒材飾品工藝,金屬工藝,",
               "project": "",
-              "projectdesc": "鋁線折字、金屬工藝、手作串珠、複合媒材創意飾品/吊飾",
-              "performanceContent": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
+              "projectdesc": "視覺藝術類：似顏繪\r\n工藝藝術類：金屬工藝、複合媒材手作創意飾品/吊飾、手作串珠、編織繩、木燒畫",
+              "performanceContent": "Q版漫畫/似顏繪,燒烙畫,編織,複合媒材飾品工藝,金屬工藝,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -16150,24 +15896,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2025212102521.jpg",
-              "buskerName": "張明文",
-              "buskerStageName": "Alumi",
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "其他-視覺藝術類,其他-工藝藝術類,繪畫,創意手作,",
-              "performanceSubItem": "Q版漫畫/似顏繪,燒烙畫,編織,複合媒材飾品工藝,金屬工藝,",
-              "project": "",
-              "projectdesc": "視覺藝術類：似顏繪\r\n工藝藝術類：金屬工藝、複合媒材手作創意飾品/吊飾、手作串珠、編織繩、木燒畫",
-              "performanceContent": "Q版漫畫/似顏繪,燒烙畫,編織,複合媒材飾品工藝,金屬工藝,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr20260529152917_6.jpeg",
               "buskerName": "楊竣富",
               "buskerStageName": "富",
@@ -16177,13 +15905,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "現場客制化插畫似顏繪",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -16620,25 +16348,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20261102180000.jpg",
               "buskerName": "李雙",
               "buskerStageName": "香香又色色的",
@@ -16648,15 +16357,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "現場速寫似顏繪、Cosplay彈奏烏克麗麗",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -17013,26 +16722,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -17185,25 +16875,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2026113124624_6.jpg",
-              "buskerName": "蔡杰翰",
-              "buskerStageName": "satohikaru",
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "水彩,素描,油畫,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "為觀光客做肖像畫、插畫、水彩、素描、油彩繪畫創作等多素材繪畫創作手作手繪作品",
-              "performanceContent": "水彩,素描,油畫,Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -17213,15 +16884,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         }
       ]
     },
@@ -17404,26 +17075,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -17742,24 +17394,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -17880,24 +17514,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": "bkr2026113124624_6.jpg",
-              "buskerName": "蔡杰翰",
-              "buskerStageName": "satohikaru",
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "水彩,素描,油畫,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "為觀光客做肖像畫、插畫、水彩、素描、油彩繪畫創作等多素材繪畫創作手作手繪作品",
-              "performanceContent": "水彩,素描,油畫,Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -18339,24 +17955,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr202562314148.jpg",
               "buskerName": "江曉群",
               "buskerStageName": "阿普蕾一號",
@@ -18366,13 +17964,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "羊毛氈手作品",
               "projectdesc": "表演藝術類：脫口秀、漫才、說書、相聲、唱歌、阿卡貝拉。\r\n視覺藝術類 ： 插畫、人像畫、立體畫、 個人標誌設計、 手繪本設計。\r\n工藝藝術類 ：飾品/吊飾、石/木繪、手繪包、鐵/鋁線裝置藝術品、羊毛氈手作品。",
               "performanceContent": "Q版漫畫/似顏繪,素描,彩繪,燒烙畫,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -18814,25 +18412,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20261102180000.jpg",
               "buskerName": "李雙",
               "buskerStageName": "香香又色色的",
@@ -18842,15 +18421,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "現場速寫似顏繪、Cosplay彈奏烏克麗麗",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 104,
@@ -19405,7 +18984,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 14,
         "totalArtists": 16,
-        "artistsWithPhoto": 13,
+        "artistsWithPhoto": 14,
         "starArtists": 0,
         "ximenArtists": 11,
         "xinyiArtists": 5
@@ -19902,25 +19481,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025211141024.jpg",
               "buskerName": "劉世淵",
               "buskerStageName": "飾飾如藝",
@@ -19930,14 +19490,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "創意飾品與手繪幸福圖騰與藝術創作\n想藉由金屬複合媒材串起無限可能創作，發揮自由想像完成作品，利用天然石（素材）種子、不同技法表現創意，紀念商品。也可以在石頭上雕刻或彩繪、圖案或文字搭配，做成各式裝飾物品，圖形符號或文字藝術，親手繪製或淺刻速寫在不同物品、風格的塗鴉創作，勾勒當下美好的回憶。",
               "performanceContent": "彩繪,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202521410934.jpg",
               "buskerName": "陳璁叡",
@@ -19948,13 +19509,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
               "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -20256,7 +19817,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
       "stats": {
         "totalSlots": 39,
         "totalArtists": 43,
-        "artistsWithPhoto": 39,
+        "artistsWithPhoto": 41,
         "starArtists": 0,
         "ximenArtists": 27,
         "xinyiArtists": 16
@@ -22003,15 +21564,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "邱羽綺",
-              "buskerStageName": null,
+              "headShot": "bkr20261216070000.jpg",
+              "buskerName": "葉芳誌",
+              "buskerStageName": "US手工坊",
               "performancetype": "Craft Arts",
               "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
+              "performanceSubItem": "金屬工藝,鋁線創作,",
               "project": "",
-              "projectdesc": "複合媒材配件飾品手作，以天然石或利用各式複合媒材及金屬配件，串珠編織手法設計做成各種飾品。（可現場客製）",
-              "performanceContent": "複合媒材飾品工藝,",
+              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
+              "performanceContent": "金屬工藝,鋁線創作,",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -22022,24 +21583,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr20261216070000.jpg",
-              "buskerName": "葉芳誌",
-              "buskerStageName": "US手工坊",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,鋁線創作,",
-              "project": "",
-              "projectdesc": "金屬編織，鋁線創作\n用金屬線條創作出任何文字跟圖形，可以現場客製樂器，卡通圖案製作，造形線客製成名片架，裝飾品等等",
-              "performanceContent": "金屬工藝,鋁線創作,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025212102521.jpg",
               "buskerName": "張明文",
               "buskerStageName": "Alumi",
@@ -22049,13 +21592,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：似顏繪\r\n工藝藝術類：金屬工藝、複合媒材手作創意飾品/吊飾、手作串珠、編織繩、木燒畫",
               "performanceContent": "Q版漫畫/似顏繪,燒烙畫,編織,複合媒材飾品工藝,金屬工藝,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -22240,24 +21783,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -22325,15 +21850,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "劉佳玫",
-              "buskerStageName": "布拉魚",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
+              "headShot": "bkr2026224141250.jpg",
+              "buskerName": "林子鈞",
+              "buskerStageName": "墨非",
+              "performancetype": "Visual Arts",
+              "performanceItem": "繪畫,",
+              "performanceSubItem": "Q版漫畫/似顏繪,素描,",
               "project": "",
-              "projectdesc": "現場以''配件''加工設計，創作屬於客人專屬飾品小物每次展演都將呈現不同手作飾品配件，想藉由金屬複合媒材串起無限可能創作。",
-              "performanceContent": "複合媒材飾品工藝,",
+              "projectdesc": "似顏繪速寫",
+              "performanceContent": "Q版漫畫/似顏繪,素描,",
               "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
@@ -22344,24 +21869,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2026224141250.jpg",
-              "buskerName": "林子鈞",
-              "buskerStageName": "墨非",
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "Q版漫畫/似顏繪,素描,",
-              "project": "",
-              "projectdesc": "似顏繪速寫",
-              "performanceContent": "Q版漫畫/似顏繪,素描,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025211141024.jpg",
               "buskerName": "劉世淵",
               "buskerStageName": "飾飾如藝",
@@ -22371,13 +21878,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "創意飾品與手繪幸福圖騰與藝術創作\n想藉由金屬複合媒材串起無限可能創作，發揮自由想像完成作品，利用天然石（素材）種子、不同技法表現創意，紀念商品。也可以在石頭上雕刻或彩繪、圖案或文字搭配，做成各式裝飾物品，圖形符號或文字藝術，親手繪製或淺刻速寫在不同物品、風格的塗鴉創作，勾勒當下美好的回憶。",
               "performanceContent": "彩繪,複合媒材飾品工藝,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -24319,25 +23826,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025212102718.jpg",
-              "buskerName": "何永欽",
-              "buskerStageName": "阿嚕咪",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "鋁線折字、金屬工藝、手作串珠、複合媒材創意飾品/吊飾",
-              "performanceContent": "鋁線創作,金屬工藝,複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025622164424_6.jpeg",
               "buskerName": "梁芳瑜",
               "buskerStageName": null,
@@ -24347,14 +23835,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "手作編織金屬蠟線手飾",
               "performanceContent": "編織,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202521410934.jpg",
               "buskerName": "陳璁叡",
@@ -24365,13 +23854,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
               "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -24543,24 +24032,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "邱羽綺",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "複合媒材飾品工藝,",
-              "project": "",
-              "projectdesc": "複合媒材配件飾品手作，以天然石或利用各式複合媒材及金屬配件，串珠編織手法設計做成各種飾品。（可現場客製）",
-              "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 3,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -25556,26 +25027,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr20260727003510_6.png",
-              "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
-              "performancetype": "Visual Arts、Performing Arts",
-              "performanceItem": "繪畫,其他-表演藝術類,",
-              "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
-              "project": "",
-              "projectdesc": "現場畫Q版人像，並結合趣味魔術互動與民眾交流。",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 104,
