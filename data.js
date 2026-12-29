@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-29T02:44:27.244790",
+  "updatedAt": "2026-12-29T13:23:41.969334",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -1585,11 +1585,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-28": {
       "date": "2026-12-28",
       "stats": {
-        "totalSlots": 12,
-        "totalArtists": 14,
-        "artistsWithPhoto": 12,
+        "totalSlots": 11,
+        "totalArtists": 13,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
-        "ximenArtists": 10,
+        "ximenArtists": 9,
         "xinyiArtists": 4
       },
       "schedule": [
@@ -2044,57 +2044,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 1,
           "district": "西門町",
           "isStar": false,
-          "venueRid": 9,
-          "venueName": "3號點",
-          "venueSubname": "漢中街H&amp;M騎樓第三根柱子前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr202521410934.jpg",
-              "buskerName": "陳璁叡",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
-              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr2026112165817.jpg",
-              "buskerName": "甯其正",
-              "buskerStageName": "甯正在畫畫 NOW",
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "繪畫,創意手作,",
-              "performanceSubItem": "素描,燒烙畫,黏土創作,",
-              "project": "",
-              "projectdesc": "街頭速畫美學，現場客製肖像漫畫、木雕電烙畫，黏土公仔捏塑、立體工藝。",
-              "performanceContent": "素描,燒烙畫,黏土創作,",
-              "bulletinRank": 2,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
           "venueRid": 10,
           "venueName": "4號點",
           "venueSubname": "漢中街H&amp;M騎樓第六根柱子前",
@@ -2335,11 +2284,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-29": {
       "date": "2026-12-29",
       "stats": {
-        "totalSlots": 12,
-        "totalArtists": 15,
-        "artistsWithPhoto": 12,
+        "totalSlots": 11,
+        "totalArtists": 14,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
-        "ximenArtists": 10,
+        "ximenArtists": 9,
         "xinyiArtists": 5
       },
       "schedule": [
@@ -2773,57 +2722,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 1,
           "district": "西門町",
           "isStar": false,
-          "venueRid": 9,
-          "venueName": "3號點",
-          "venueSubname": "漢中街H&amp;M騎樓第三根柱子前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr2026112165817.jpg",
-              "buskerName": "甯其正",
-              "buskerStageName": "甯正在畫畫 NOW",
-              "performancetype": "Visual Arts、Craft Arts",
-              "performanceItem": "繪畫,創意手作,",
-              "performanceSubItem": "素描,燒烙畫,黏土創作,",
-              "project": "",
-              "projectdesc": "街頭速畫美學，現場客製肖像漫畫、木雕電烙畫，黏土公仔捏塑、立體工藝。",
-              "performanceContent": "素描,燒烙畫,黏土創作,",
-              "bulletinRank": 1,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr202521410934.jpg",
-              "buskerName": "陳璁叡",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
-              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
           "venueRid": 10,
           "venueName": "4號點",
           "venueSubname": "漢中街H&amp;M騎樓第六根柱子前",
@@ -3028,11 +2926,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-30": {
       "date": "2026-12-30",
       "stats": {
-        "totalSlots": 12,
-        "totalArtists": 14,
-        "artistsWithPhoto": 12,
+        "totalSlots": 11,
+        "totalArtists": 13,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
-        "ximenArtists": 10,
+        "ximenArtists": 9,
         "xinyiArtists": 4
       },
       "schedule": [
@@ -3447,75 +3345,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 1,
           "district": "西門町",
           "isStar": false,
-          "venueRid": 9,
-          "venueName": "3號點",
-          "venueSubname": "漢中街H&amp;M騎樓第三根柱子前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr202521410934.jpg",
-              "buskerName": "陳璁叡",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
-              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr202532814651.jpg",
-              "buskerName": "吳吉安",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "捏麵人",
-              "performanceContent": "捏麵人,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
-              "headShot": null,
-              "buskerName": "王泳心",
-              "buskerStageName": "墨知",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,繪畫,",
-              "performanceSubItem": "Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "現場似顏繪Q版人像 為現場遊客觀光客繪製人像紀念",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
-              "viewname": 2,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
-            }
-          ]
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
           "venueRid": 10,
           "venueName": "4號點",
           "venueSubname": "漢中街H&amp;M騎樓第六根柱子前",
@@ -3738,11 +3567,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-31": {
       "date": "2026-12-31",
       "stats": {
-        "totalSlots": 15,
-        "totalArtists": 17,
-        "artistsWithPhoto": 15,
+        "totalSlots": 14,
+        "totalArtists": 16,
+        "artistsWithPhoto": 14,
         "starArtists": 0,
-        "ximenArtists": 11,
+        "ximenArtists": 10,
         "xinyiArtists": 6
       },
       "schedule": [
@@ -4333,57 +4162,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "placeRid": 1,
           "district": "西門町",
           "isStar": false,
-          "venueRid": 9,
-          "venueName": "3號點",
-          "venueSubname": "漢中街H&amp;M騎樓第三根柱子前",
-          "timeRid": 2,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr202521410934.jpg",
-              "buskerName": "陳璁叡",
-              "buskerStageName": null,
-              "performancetype": "Visual Arts",
-              "performanceItem": "繪畫,",
-              "performanceSubItem": "素描,粉彩,Q版漫畫/似顏繪,",
-              "project": "",
-              "projectdesc": "人像素描(色鉛筆、粉彩、鉛筆)人像、油畫(人像、風景)",
-              "performanceContent": "素描,粉彩,Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr202532814651.jpg",
-              "buskerName": "吳吉安",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "傳統工藝,",
-              "performanceSubItem": "捏麵人,",
-              "project": "",
-              "projectdesc": "捏麵人",
-              "performanceContent": "捏麵人,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
           "venueRid": 10,
           "venueName": "4號點",
           "venueSubname": "漢中街H&amp;M騎樓第六根柱子前",
@@ -4659,25 +4437,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": null,
-              "buskerName": "江麗珠",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,",
-              "performanceSubItem": "歌唱,",
-              "project": "",
-              "projectdesc": "伴唱歌演唱",
-              "performanceContent": "歌唱,",
-              "bulletinRank": 1,
-              "viewname": 1,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20260824122300_6.jpeg",
               "buskerName": "戴芯鈴",
               "buskerStageName": "羽寒",
@@ -4687,14 +4446,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "自彈自唱",
               "performanceContent": "歌唱,鍵盤/電子琴,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr20261216163000.jpg",
               "buskerName": "吳孟勳",
@@ -4705,13 +4465,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "歌唱表演",
               "performanceContent": "歌唱,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -4728,25 +4488,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20251121175318.jpg",
-              "buskerName": "羅仕茹",
-              "buskerStageName": "羅小白",
-              "performancetype": "Performing Arts",
-              "performanceItem": "打擊樂器類(爵士鼓),",
-              "performanceSubItem": "爵士鼓,",
-              "project": "",
-              "projectdesc": "爵士鼓",
-              "performanceContent": "爵士鼓,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": null,
               "buskerName": "江麗珠",
               "buskerStageName": null,
@@ -4756,14 +4497,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "伴唱歌演唱",
               "performanceContent": "歌唱,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 1,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr20260824122300_6.jpeg",
               "buskerName": "戴芯鈴",
@@ -4774,13 +4516,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "自彈自唱",
               "performanceContent": "歌唱,鍵盤/電子琴,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -6516,25 +6258,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr20261209133000.jpg",
-              "buskerName": "張佳琪",
-              "buskerStageName": "Nasume娜蘇米",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,",
-              "performanceSubItem": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
-              "project": null,
-              "projectdesc": "金屬雕塑結合花藝作品\r\n現場鋁線折字(中文、英文、日文、韓文)，鋁線造形鑰匙圈、客製化服務指定樣式、飾品設計(項鍊、手鋉、耳環等)、文具用品創作(迴紋針、名片架、文件夾等)。金屬造形結合花藝作品。",
-              "performanceContent": "金屬工藝,複合媒材飾品工藝,鋁線創作,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr20260529152917_6.jpeg",
               "buskerName": "楊竣富",
               "buskerStageName": "富",
@@ -6544,15 +6267,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "現場客制化插畫似顏繪",
               "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -6636,25 +6359,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -6664,15 +6368,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -6704,26 +6408,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -8948,25 +8633,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -8976,15 +8642,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -9016,26 +8682,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -11257,26 +10904,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -11291,25 +10919,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -11319,15 +10928,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
+              "isStar": false
             }
-          ]
+          ],
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -14819,24 +14428,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "西門町",
               "isStar": false,
               "waitlistRank": "備1"
-            },
-            {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 3,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備2"
             }
           ]
         },
@@ -17101,26 +16692,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "isStar": false
             }
           ],
-          "waitlist": [
-            {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
+          "waitlist": []
         },
         {
           "placeRid": 1,
@@ -19443,24 +19015,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -19470,13 +19024,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -19512,24 +19066,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2025227141544.jpg",
-              "buskerName": "巫筱芳",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts、Visual Arts、Craft Arts",
-              "performanceItem": "其他-表演藝術類,其他-工藝藝術類,繪畫,",
-              "performanceSubItem": "行動雕像,懸絲偶,Q版漫畫/似顏繪,",
-              "project": "手工製作人偶",
-              "projectdesc": "手偶、懸絲偶演出、行動雕像、現場圖像繪製、手工製作人偶",
-              "performanceContent": "Q版漫畫/似顏繪,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025314141314.jpg",
               "buskerName": "林朱音",
               "buskerStageName": null,
@@ -19539,13 +19075,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "視覺藝術類：素描、粉彩、水彩、油畫、壓克力、彩繪紙粘土、面具、T恤，牛仔衣服、褲子,手作飾品",
               "performanceContent": "Q版漫畫/似顏繪,水彩,油畫,粉彩,素描,彩繪,攝影,金屬工藝,編織,複合媒材飾品工藝,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
