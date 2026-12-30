@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2026-12-30T01:08:10.750973",
+  "updatedAt": "2026-12-30T12:39:07.821597",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -1585,12 +1585,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-29": {
       "date": "2026-12-29",
       "stats": {
-        "totalSlots": 12,
-        "totalArtists": 15,
-        "artistsWithPhoto": 12,
+        "totalSlots": 11,
+        "totalArtists": 14,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
         "ximenArtists": 10,
-        "xinyiArtists": 5
+        "xinyiArtists": 4
       },
       "schedule": [
         {
@@ -1763,57 +1763,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
             }
           ],
           "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 307,
-          "venueName": "5號點",
-          "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr20243200262_6.jpeg",
-              "buskerName": "何闊光",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,",
-              "performanceSubItem": "",
-              "project": "永生花、乾燥花之插花設計",
-              "projectdesc": "永生花、乾燥花之插花設計",
-              "performanceContent": "永生花、乾燥花之插花設計",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr20260613230001.jpg",
-              "buskerName": "于欣佑",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,",
-              "performanceSubItem": "",
-              "project": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "projectdesc": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "performanceContent": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            }
-          ]
         },
         {
           "placeRid": 1,
@@ -2278,12 +2227,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-30": {
       "date": "2026-12-30",
       "stats": {
-        "totalSlots": 12,
-        "totalArtists": 14,
-        "artistsWithPhoto": 12,
+        "totalSlots": 11,
+        "totalArtists": 13,
+        "artistsWithPhoto": 11,
         "starArtists": 0,
         "ximenArtists": 10,
-        "xinyiArtists": 4
+        "xinyiArtists": 3
       },
       "schedule": [
         {
@@ -2428,38 +2377,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "複合媒材/客制飾品製作、鉤針編織，1.使用複合式媒材(例如UV膠、金屬、凝膠等)做出飾品。 2.鉤針編織",
               "performanceContent": "複合媒材飾品工藝,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 307,
-          "venueName": "5號點",
-          "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr20260613230001.jpg",
-              "buskerName": "于欣佑",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,",
-              "performanceSubItem": "",
-              "project": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "projectdesc": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "performanceContent": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
               "bulletinRank": 1,
               "viewname": 0,
               "isGroup": null,
@@ -2988,12 +2905,12 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2026-12-31": {
       "date": "2026-12-31",
       "stats": {
-        "totalSlots": 15,
-        "totalArtists": 17,
-        "artistsWithPhoto": 15,
+        "totalSlots": 14,
+        "totalArtists": 16,
+        "artistsWithPhoto": 14,
         "starArtists": 0,
         "ximenArtists": 11,
-        "xinyiArtists": 6
+        "xinyiArtists": 5
       },
       "schedule": [
         {
@@ -3251,57 +3168,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "district": "信義區",
               "isStar": false,
               "waitlistRank": "備2"
-            }
-          ]
-        },
-        {
-          "placeRid": 104,
-          "district": "信義區",
-          "isStar": false,
-          "venueRid": 307,
-          "venueName": "5號點",
-          "venueSubname": "BELLAVITA前側(左側，面向新光三越A4)",
-          "timeRid": 172,
-          "timeName": "晚上1800-2200",
-          "timeStart": "18:00",
-          "timeEnd": "22:00",
-          "artists": [
-            {
-              "headShot": "bkr20260613230001.jpg",
-              "buskerName": "于欣佑",
-              "buskerStageName": null,
-              "performancetype": "Craft Arts",
-              "performanceItem": "其他-工藝藝術類,",
-              "performanceSubItem": "",
-              "project": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "projectdesc": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "performanceContent": "現場插花,包花,捧花設計工藝(乾燥花)、氣球花束",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
-              "headShot": "bkr202521210296.jpg",
-              "buskerName": "楊雅嵐",
-              "buskerStageName": "楓牛革",
-              "performancetype": "Craft Arts",
-              "performanceItem": "創意手作,傳統工藝,",
-              "performanceSubItem": "複合媒材飾品工藝,皮雕,",
-              "project": "",
-              "projectdesc": "手工皮件製作與現場製作皮件作品",
-              "performanceContent": "複合媒材飾品工藝,皮雕,",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
             }
           ]
         },
@@ -6289,25 +6155,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "17:30",
           "artists": [
             {
-              "headShot": "bkr2025121011118.jpg",
-              "buskerName": "謝昇宏",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "歌唱或口技類,",
-              "performanceSubItem": "歌唱,",
-              "project": "",
-              "projectdesc": "唱歌",
-              "performanceContent": "歌唱,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 104,
-              "district": "信義區",
-              "isStar": false
-            }
-          ],
-          "waitlist": [
-            {
               "headShot": "bkr2025317135522.jpg",
               "buskerName": "曾熯明",
               "buskerStageName": "Bill街頭演奏會",
@@ -6317,14 +6164,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "德國手搖管風琴演奏",
               "projectdesc": "線偶表演拉小提琴及猴子樂團逗趣表演",
               "performanceContent": "德國手搖管風琴",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr202531714037.jpg",
               "buskerName": "李灌晏",
@@ -6335,13 +6183,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "吉他彈唱、歌唱",
               "performanceContent": "歌唱,吉他,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "placeRid": 104,
               "district": "信義區",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
