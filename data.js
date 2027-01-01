@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2027-01-01T01:08:19.703050",
+  "updatedAt": "2027-01-01T13:28:47.156980",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -9961,23 +9961,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           "timeEnd": "22:00",
           "artists": [
             {
-              "headShot": "bkr20261204133000.jpg",
-              "buskerName": "蘇駿朋",
-              "buskerStageName": null,
-              "performancetype": "Performing Arts",
-              "performanceItem": "民俗技藝,特技類,其他-表演藝術類,",
-              "performanceSubItem": "倒立,特技/花式武術,馬戲,",
-              "project": "特技晃管",
-              "projectdesc": "晃管，倒立特技展演",
-              "performanceContent": "倒立,特技/花式武術,馬戲,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            },
-            {
               "headShot": "bkr20251029103927.jpg",
               "buskerName": "丘皖妮",
               "buskerStageName": "Evelyn",
@@ -10010,9 +9993,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "placeRid": 1,
               "district": "西門町",
               "isStar": false
-            }
-          ],
-          "waitlist": [
+            },
             {
               "headShot": "bkr2025211135718.jpg",
               "buskerName": "許念慈",
@@ -10023,14 +10004,15 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "表演藝術.互動雜耍小丑.水晶球.八字環.呼拉圈.武幻.彩虹彈簧.氣球.丟球.溜溜球.行動雕像.默劇.跳舞.唱歌.倒立.特技.cosplay \r\n工藝藝術類:金屬線編織及複合媒材創作.金工.陶藝.串珠.",
               "performanceContent": "水晶球,花式扯鈴,花式呼拉圈,倒立,特技/花式武術,馬戲,溜溜球,雜耍,舞蹈,默劇,小丑,行動雕像,氣球秀,",
-              "bulletinRank": 2,
+              "bulletinRank": 1,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
+              "isStar": false
+            }
+          ],
+          "waitlist": [
             {
               "headShot": "bkr2025825101635.jpg",
               "buskerName": "李承泰",
@@ -10041,13 +10023,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "特技倒立",
               "performanceContent": "倒立,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -14879,11 +14861,11 @@ window.INITIAL_BUSKER_FULL_DATA = {
     "2027-01-10": {
       "date": "2027-01-10",
       "stats": {
-        "totalSlots": 41,
-        "totalArtists": 45,
-        "artistsWithPhoto": 42,
+        "totalSlots": 40,
+        "totalArtists": 44,
+        "artistsWithPhoto": 41,
         "starArtists": 0,
-        "ximenArtists": 29,
+        "ximenArtists": 28,
         "xinyiArtists": 16
       },
       "schedule": [
@@ -17227,38 +17209,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "waitlistRank": "備1"
             }
           ]
-        },
-        {
-          "placeRid": 1,
-          "district": "西門町",
-          "isStar": false,
-          "venueRid": 17,
-          "venueName": "11號點",
-          "venueSubname": "武昌街二段81號",
-          "timeRid": 1,
-          "timeName": "下午1330-1730",
-          "timeStart": "13:30",
-          "timeEnd": "17:30",
-          "artists": [
-            {
-              "headShot": "bkr2025722101242.jpg",
-              "buskerName": "吳易璉",
-              "buskerStageName": "易璉的畫畫粉絲團",
-              "performancetype": "Visual Arts",
-              "performanceItem": "其他-視覺藝術類,繪畫,",
-              "performanceSubItem": "Q版漫畫/似顏繪,粉彩,素描,彩繪,",
-              "project": "",
-              "projectdesc": "人像、動物繪畫",
-              "performanceContent": "Q版漫畫/似顏繪,粉彩,素描,彩繪,",
-              "bulletinRank": 1,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false
-            }
-          ],
-          "waitlist": []
         }
       ]
     },
