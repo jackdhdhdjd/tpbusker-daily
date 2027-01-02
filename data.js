@@ -1,6 +1,6 @@
 window.INITIAL_BUSKER_FULL_DATA = {
   "isSuccess": true,
-  "updatedAt": "2027-01-02T01:02:24.364344",
+  "updatedAt": "2027-01-02T12:00:04.391489",
   "place": {
     "placeRid": "ALL",
     "placeName": "臺北市雙商圈全覽（西門町 ＋ 信義區）",
@@ -12225,7 +12225,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -12294,7 +12294,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -14642,7 +14642,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -14730,7 +14730,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -15270,24 +15270,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2025318144857.jpg",
-              "buskerName": "王紹丞",
-              "buskerStageName": "新心劇團",
-              "performancetype": "Performing Arts",
-              "performanceItem": "其他-表演藝術類,",
-              "performanceSubItem": "",
-              "project": "歡樂馬戲(獨輪車獨輪車、踩大球、雜耍舞蹈、大環)",
-              "projectdesc": "歡樂馬戲(獨輪車獨輪車、踩大球、雜耍舞蹈、大環)",
-              "performanceContent": "大球",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": "bkr2025211135718.jpg",
               "buskerName": "許念慈",
               "buskerStageName": "Mr.小安先生",
@@ -15297,13 +15279,13 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "表演藝術.互動雜耍小丑.水晶球.八字環.呼拉圈.武幻.彩虹彈簧.氣球.丟球.溜溜球.行動雕像.默劇.跳舞.唱歌.倒立.特技.cosplay \r\n工藝藝術類:金屬線編織及複合媒材創作.金工.陶藝.串珠.",
               "performanceContent": "水晶球,花式扯鈴,花式呼拉圈,倒立,特技/花式武術,馬戲,溜溜球,雜耍,舞蹈,默劇,小丑,行動雕像,氣球秀,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 2,
               "isGroup": null,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -15339,24 +15321,6 @@ window.INITIAL_BUSKER_FULL_DATA = {
           ],
           "waitlist": [
             {
-              "headShot": "bkr2025318144857.jpg",
-              "buskerName": "王紹丞",
-              "buskerStageName": "新心劇團",
-              "performancetype": "Performing Arts",
-              "performanceItem": "其他-表演藝術類,",
-              "performanceSubItem": "",
-              "project": "歡樂馬戲(獨輪車獨輪車、踩大球、雜耍舞蹈、大環)",
-              "projectdesc": "歡樂馬戲(獨輪車獨輪車、踩大球、雜耍舞蹈、大環)",
-              "performanceContent": "大球",
-              "bulletinRank": 2,
-              "viewname": 0,
-              "isGroup": null,
-              "placeRid": 1,
-              "district": "西門町",
-              "isStar": false,
-              "waitlistRank": "備1"
-            },
-            {
               "headShot": null,
               "buskerName": "李沛霖",
               "buskerStageName": "沛公",
@@ -15366,14 +15330,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": "",
               "projectdesc": "自彈自唱、主唱、樂團、電子琴",
               "performanceContent": "歌唱,鍵盤/電子琴,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             },
             {
               "headShot": "bkr20261017233001.jpg",
@@ -15385,14 +15349,14 @@ window.INITIAL_BUSKER_FULL_DATA = {
               "project": null,
               "projectdesc": "吉他演奏",
               "performanceContent": "歌唱,鍵盤/電子琴,",
-              "bulletinRank": 3,
+              "bulletinRank": 2,
               "viewname": 0,
               "isGroup": null,
               "isGroupMember": true,
               "placeRid": 1,
               "district": "西門町",
               "isStar": false,
-              "waitlistRank": "備2"
+              "waitlistRank": "備1"
             }
           ]
         },
@@ -17601,7 +17565,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -18247,7 +18211,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
@@ -19840,7 +19804,7 @@ window.INITIAL_BUSKER_FULL_DATA = {
             {
               "headShot": "bkr20260727003510_6.png",
               "buskerName": "江志煌",
-              "buskerStageName": "💛蝗蟲似顏繪",
+              "buskerStageName": "💛蝗蟲似顏繪💛",
               "performancetype": "Visual Arts、Performing Arts",
               "performanceItem": "繪畫,其他-表演藝術類,",
               "performanceSubItem": "Q版漫畫/似顏繪,魔術,",
